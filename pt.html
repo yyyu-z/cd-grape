@@ -1,0 +1,1698 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>天津茶淀玫瑰香葡萄 · 地标品牌官网</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+    <script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                colors: {
+                    primary: '#5B1D85', 'primary-dark': '#3D0F5F', 'primary-soft': '#8B4DB3',
+                    secondary: '#D4AF37', 'secondary-dark': '#A8871C',
+                    accent: '#C1272D', cream: '#FAF6EF', ink: '#1A0B2E', muted: '#6B5E7E'
+                },
+                fontFamily: {
+                    serif: ['"Noto Serif SC"', 'serif'],
+                    sans: ['"Noto Sans SC"', 'sans-serif'],
+                    display: ['"Cormorant Garamond"', 'serif']
+                }
+            }
+        }
+    }
+    </script>
+    <style>
+        * { -webkit-font-smoothing: antialiased; }
+        html { scroll-behavior: smooth; }
+        body { font-family: '"Noto Sans SC"', sans-serif; color: #1A0B2E; background: #FAF6EF; }
+        h1, h2, h3, h4, .serif { font-family: '"Noto Serif SC"', serif; }
+        .display { font-family: '"Cormorant Garamond"', serif; }
+        .eyebrow { font-family: '"Cormorant Garamond"', serif; font-style: italic; letter-spacing: 0.08em; color: #A8871C; }
+        .section-title { position: relative; display: inline-flex; align-items: center; gap: 1rem; }
+        .section-title::before, .section-title::after { content: ''; width: 40px; height: 1px; background: linear-gradient(to right, transparent, #D4AF37, transparent); }
+        .gold-text { background: linear-gradient(135deg, #D4AF37 0%, #F5E1A0 50%, #D4AF37 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .chapter-num { font-family: '"Cormorant Garamond"', serif; font-size: 4.5rem; font-weight: 300; font-style: italic; line-height: 1; background: linear-gradient(135deg, #5B1D85 0%, #D4AF37 100%); -webkit-background-clip: text; background-clip: text; color: transparent; opacity: 0.85; }
+        .card-hover { transition: transform .5s cubic-bezier(.2,.8,.2,1), box-shadow .5s; }
+        .card-hover:hover { transform: translateY(-6px); box-shadow: 0 20px 50px -15px rgba(91,29,133,.25); }
+        .btn-primary { background: linear-gradient(135deg, #5B1D85, #3D0F5F); color: white; padding: 0.75rem 2rem; border-radius: 9999px; font-weight: 600; letter-spacing: 0.05em; transition: all .3s; border: 1px solid transparent; display: inline-block; }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 30px -8px rgba(91,29,133,.5); }
+        .btn-gold { background: linear-gradient(135deg, #D4AF37, #A8871C); color: #1A0B2E; padding: 0.75rem 2rem; border-radius: 9999px; font-weight: 700; letter-spacing: 0.05em; transition: all .3s; display: inline-block; }
+        .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 12px 30px -8px rgba(212,175,55,.6); }
+        .btn-outline { background: transparent; color: #5B1D85; padding: 0.65rem 1.75rem; border-radius: 9999px; font-weight: 600; border: 1.5px solid #5B1D85; transition: all .3s; display: inline-block; }
+        .btn-outline:hover { background: #5B1D85; color: white; }
+        .nav-tab { position: relative; padding: 0.5rem 0.25rem; font-weight: 500; color: #6B5E7E; transition: color .3s; font-family: '"Noto Serif SC"', serif; cursor: pointer; }
+        .nav-tab:hover { color: #5B1D85; }
+        .nav-tab.active { color: #5B1D85; }
+        .nav-tab.active::after { content: ''; position: absolute; left: 0; right: 0; bottom: -6px; height: 2px; background: linear-gradient(90deg, transparent, #D4AF37, transparent); }
+        .tab-panel { display: none; }
+        .tab-panel.active { display: block; animation: tabIn .5s ease-out forwards; }
+        @keyframes tabIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes fadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes floatSlow { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-15px); } }
+        @keyframes glowPulse { 0%,100% { box-shadow: 0 0 20px rgba(212,175,55,.3); } 50% { box-shadow: 0 0 40px rgba(212,175,55,.6); } }
+        .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s ease-out, transform .8s ease-out; }
+        .reveal.show { opacity: 1; transform: translateY(0); }
+        .modal-backdrop { background: rgba(26,11,46,.75); backdrop-filter: blur(8px); }
+        .toast { position: fixed; bottom: 2rem; left: 50%; transform: translateX(-50%) translateY(100px); background: #1A0B2E; color: white; padding: .9rem 1.8rem; border-radius: 9999px; box-shadow: 0 15px 40px -10px rgba(0,0,0,.5); z-index: 9999; opacity: 0; transition: opacity .3s, transform .3s; border: 1px solid rgba(212,175,55,.3); font-size: .9rem; }
+        .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+        .toast.success { background: linear-gradient(135deg, #5B1D85, #3D0F5F); }
+        .toast.gold { background: linear-gradient(135deg, #D4AF37, #A8871C); color: #1A0B2E; }
+        .pill { padding: .5rem 1.5rem; border-radius: 9999px; border: 1.5px solid #D4AF37; color: #5B1D85; font-weight: 600; font-size: .9rem; transition: all .3s; background: transparent; cursor: pointer; }
+        .pill:hover { background: rgba(212,175,55,.1); }
+        .pill.active { background: linear-gradient(135deg, #5B1D85, #3D0F5F); color: white; border-color: #5B1D85; }
+        .timeline-dot { width: 18px; height: 18px; border-radius: 50%; background: #D4AF37; border: 3px solid #5B1D85; box-shadow: 0 0 0 6px rgba(212,175,55,.15); }
+        .back-top { position: fixed; right: 1.5rem; bottom: 2rem; width: 44px; height: 44px; border-radius: 50%; background: white; border: 1.5px solid #D4AF37; color: #5B1D85; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 25px -5px rgba(91,29,133,.25); z-index: 50; opacity: 0; pointer-events: none; transition: opacity .3s, transform .3s; cursor: pointer; }
+        .back-top.show { opacity: 1; pointer-events: auto; }
+        .back-top:hover { transform: translateY(-4px); background: #5B1D85; color: white; }
+        .stars { color: #D4AF37; }
+        .img-frame { position: relative; overflow: hidden; }
+        .img-frame img { transition: transform .8s cubic-bezier(.2,.8,.2,1); }
+        .img-frame:hover img { transform: scale(1.06); }
+        .ink-seal { display: inline-block; padding: 4px 10px; background: #C1272D; color: white; font-family: '"Noto Serif SC"', serif; font-weight: 700; font-size: .7rem; letter-spacing: .2em; transform: rotate(-4deg); }
+        .live-dot { display: inline-block; width: 8px; height: 8px; background: #ef4444; border-radius: 50%; animation: glowPulse 1.5s infinite; margin-right: 6px; }
+        .hero-overlay { background: linear-gradient(135deg, rgba(26,11,46,.85) 0%, rgba(91,29,133,.7) 50%, rgba(26,11,46,.9) 100%); }
+        .tab-content-inner { animation: fadeUp .6s ease-out; }
+        .float-slow { animation: floatSlow 6s ease-in-out infinite; }
+        .glow-pulse { animation: glowPulse 3s ease-in-out infinite; }
+    </style>
+</head>
+<body>
+
+<div id="toast" class="toast"></div>
+
+<!-- NAV -->
+<nav id="mainNav" class="fixed top-0 left-0 right-0 z-50 bg-cream/90 backdrop-blur-lg border-b border-secondary/20">
+    <div class="container mx-auto px-4 lg:px-8">
+        <div class="flex items-center justify-between h-16 lg:h-20">
+            <a href="#" data-tab="home" class="flex items-center gap-3 tab-switcher">
+                <div class="w-11 h-11 rounded-full bg-gradient-to-br from-primary to-primary-dark flex items-center justify-center ring-2 ring-secondary/40 overflow-hidden">
+                    <img src="https://p6-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/super_tool/db99fb7850c34161baba6e4f64bf3527~tplv-a9rns2rl98-image.image?lk3s=8e244e95&rcl=20260419210306E3DDC5DD6356C2AA529E&rrcfp=f06b921b&x-expires=1779195842&x-signature=%2BzrJsoPiYxhPtL%2FbcLtmUrBz2nI%3D" alt="IP" class="w-full h-full object-cover" onerror="this.style.display='none';this.parentElement.innerHTML='<span class=&quot;serif text-secondary font-bold&quot;>茶</span>'">
+                </div>
+                <div class="hidden sm:block">
+                    <div class="serif text-primary font-bold leading-tight text-base">茶淀玫瑰香</div>
+                    <div class="eyebrow text-xs leading-tight">ROSE · GRAPE · SINCE 1890</div>
+                </div>
+            </a>
+            <div class="hidden md:flex items-center gap-8 lg:gap-10">
+                <a href="#" data-tab="home" class="nav-tab tab-switcher active">首页</a>
+                <a href="#" data-tab="ip" class="nav-tab tab-switcher">IP 展示</a>
+                <a href="#" data-tab="trade" class="nav-tab tab-switcher">助农交易</a>
+                <a href="#" data-tab="promote" class="nav-tab tab-switcher">互动推广</a>
+                <a href="#" data-tab="data" class="nav-tab tab-switcher">数据服务</a>
+                <a href="#" data-tab="more" class="nav-tab tab-switcher">故事馆</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <button onclick="openModal('search')" class="w-10 h-10 rounded-full bg-white border border-secondary/30 text-primary hover:bg-primary hover:text-white transition-colors" aria-label="搜索">
+                    <i class="fa fa-search"></i>
+                </button>
+                <button onclick="openModal('cart')" class="relative w-10 h-10 rounded-full bg-white border border-secondary/30 text-primary hover:bg-primary hover:text-white transition-colors" aria-label="购物车">
+                    <i class="fa fa-shopping-cart"></i>
+                    <span id="cartBadge" class="absolute -top-1 -right-1 bg-accent text-white text-xs w-5 h-5 rounded-full flex items-center justify-center font-bold hidden">0</span>
+                </button>
+                <button onclick="toggleMobileNav()" class="md:hidden w-10 h-10 rounded-full bg-white border border-secondary/30 text-primary" aria-label="菜单">
+                    <i class="fa fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobileNav" class="hidden md:hidden pb-4 flex-col gap-2">
+            <a href="#" data-tab="home" class="tab-switcher nav-tab active text-left py-2 block">首页</a>
+            <a href="#" data-tab="ip" class="tab-switcher nav-tab text-left py-2 block">IP 展示</a>
+            <a href="#" data-tab="trade" class="tab-switcher nav-tab text-left py-2 block">助农交易</a>
+            <a href="#" data-tab="promote" class="tab-switcher nav-tab text-left py-2 block">互动推广</a>
+            <a href="#" data-tab="data" class="tab-switcher nav-tab text-left py-2 block">数据服务</a>
+            <a href="#" data-tab="more" class="tab-switcher nav-tab text-left py-2 block">故事馆</a>
+        </div>
+    </div>
+</nav>
+
+<main class="pt-16 lg:pt-20">
+
+
+<!-- ============== TAB: HOME ============== -->
+<div id="tab-home" class="tab-panel active">
+    <!-- HERO -->
+    <section class="relative min-h-[85vh] flex items-center overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="https://p11-doubao-search-sign.byteimg.com/labis/3f36d4bb9fc5265b56cda378276dd029~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1792155819&x-signature=EeHNFKti8Py3cN9ACOrHvH7Z%2Bek%3D" alt="茶淀葡萄园" class="w-full h-full object-cover">
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+        <div class="container mx-auto px-4 lg:px-8 relative z-10 py-20">
+            <div class="max-w-3xl">
+                <div class="eyebrow text-secondary text-base mb-4">— 地理标志保护产品 · Since 1890 —</div>
+                <h1 class="serif text-5xl md:text-7xl font-bold text-white leading-tight mb-6">
+                    <span class="block">茶淀玫瑰香</span>
+                    <span class="block gold-text mt-2">一串北纬39°的诗</span>
+                </h1>
+                <p class="text-white/85 text-lg md:text-xl max-w-2xl mb-10 leading-relaxed">
+                    百年葡园 · 海河之畔 · 非遗传承。融合天津津味文化与玫瑰香甜蜜，从田间到舌尖，讲述一颗葡萄的故事。
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <button class="btn-gold" data-tab-target="trade">
+                        <i class="fa fa-shopping-bag mr-2"></i>探索产品
+                    </button>
+                    <button class="btn-outline !text-white !border-white/60 hover:!bg-white hover:!text-primary" data-tab-target="ip">
+                        <i class="fa fa-leaf mr-2"></i>品牌故事
+                    </button>
+                </div>
+                <!-- 数据条 -->
+                <div class="grid grid-cols-3 gap-8 mt-16 max-w-2xl">
+                    <div>
+                        <div class="display text-4xl md:text-5xl text-secondary font-semibold">130<span class="text-2xl">+</span></div>
+                        <div class="text-white/70 text-sm mt-1">年种植传承</div>
+                    </div>
+                    <div>
+                        <div class="display text-4xl md:text-5xl text-secondary font-semibold">50<span class="text-2xl">+</span></div>
+                        <div class="text-white/70 text-sm mt-1">核心签约农户</div>
+                    </div>
+                    <div>
+                        <div class="display text-4xl md:text-5xl text-secondary font-semibold">¥1250<span class="text-2xl">万</span></div>
+                        <div class="text-white/70 text-sm mt-1">年度交易额</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 滚动提示 -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 text-white/60 text-sm flex flex-col items-center gap-2">
+            <span class="eyebrow">scroll</span>
+            <i class="fa fa-angle-down text-xl"></i>
+        </div>
+    </section>
+
+    <!-- 模块入口卡片 -->
+    <section class="py-20 lg:py-28 bg-cream">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <div class="eyebrow mb-3">— Explore The Brand —</div>
+                <h2 class="serif text-4xl md:text-5xl font-bold section-title">品牌全貌</h2>
+                <p class="text-muted mt-5 max-w-xl mx-auto">五大模块，承载一颗葡萄从地理到餐桌的全部叙事</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+                <!-- 卡片1 IP -->
+                <div data-tab-target="ip" class="tab-switcher-card group relative bg-white rounded-2xl overflow-hidden card-hover cursor-pointer">
+                    <div class="img-frame h-56">
+                        <img src="https://p6-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/super_tool/db99fb7850c34161baba6e4f64bf3527~tplv-a9rns2rl98-image.image?lk3s=8e244e95&rcl=20260419210306E3DDC5DD6356C2AA529E&rrcfp=f06b921b&x-expires=1779195842&x-signature=%2BzrJsoPiYxhPtL%2FbcLtmUrBz2nI%3D" alt="IP形象" class="w-full h-full object-contain p-6 bg-gradient-to-br from-primary/5 to-secondary/5">
+                    </div>
+                    <div class="p-6">
+                        <div class="display text-xs text-secondary-dark italic mb-1">Chapter 01</div>
+                        <h3 class="serif text-xl font-bold text-primary mb-2">IP 展示</h3>
+                        <p class="text-sm text-muted leading-relaxed">IP 故事馆、葡萄精灵形象、包装设计、津味场景融合与项目足迹</p>
+                        <div class="mt-4 text-primary font-semibold text-sm flex items-center gap-2 group-hover:gap-3 transition-all">
+                            进入模块 <i class="fa fa-long-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- 卡片2 交易 -->
+                <div data-tab-target="trade" class="tab-switcher-card group relative bg-white rounded-2xl overflow-hidden card-hover cursor-pointer">
+                    <div class="img-frame h-56">
+                        <img src="https://p3-doubao-search-sign.byteimg.com/labis/6e7205d94362ce39737dc6320de49272~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1792155819&x-signature=HJQ0J4NSaUR2RUe7j65GeQ35dDk%3D" alt="葡萄" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="display text-xs text-secondary-dark italic mb-1">Chapter 02</div>
+                        <h3 class="serif text-xl font-bold text-primary mb-2">助农交易</h3>
+                        <p class="text-sm text-muted leading-relaxed">优质农户、完整产品体系、交易保障与全程溯源</p>
+                        <div class="mt-4 text-primary font-semibold text-sm flex items-center gap-2 group-hover:gap-3 transition-all">
+                            进入模块 <i class="fa fa-long-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- 卡片3 推广 -->
+                <div data-tab-target="promote" class="tab-switcher-card group relative bg-white rounded-2xl overflow-hidden card-hover cursor-pointer">
+                    <div class="img-frame h-56">
+                        <img src="https://p11-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/super_tool/8b5894ea22ee4910923847919ffe83c5~tplv-a9rns2rl98-image.image?lk3s=8e244e95&rcl=20260419210306E3DDC5DD6356C2AA529E&rrcfp=f06b921b&x-expires=1779195846&x-signature=cIlkwn0ChHJwV6%2FOIA7kTY4%2BuzQ%3D" alt="互动" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="display text-xs text-secondary-dark italic mb-1">Chapter 03</div>
+                        <h3 class="serif text-xl font-bold text-primary mb-2">互动推广</h3>
+                        <p class="text-sm text-muted leading-relaxed">话题广场、直播预告、采摘预约与分享裂变</p>
+                        <div class="mt-4 text-primary font-semibold text-sm flex items-center gap-2 group-hover:gap-3 transition-all">
+                            进入模块 <i class="fa fa-long-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- 卡片4 数据 -->
+                <div data-tab-target="data" class="tab-switcher-card group relative bg-white rounded-2xl overflow-hidden card-hover cursor-pointer">
+                    <div class="img-frame h-56 bg-gradient-to-br from-primary/10 to-secondary/10 flex items-center justify-center">
+                        <i class="fa fa-pie-chart text-primary text-7xl opacity-40"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="display text-xs text-secondary-dark italic mb-1">Chapter 04</div>
+                        <h3 class="serif text-xl font-bold text-primary mb-2">数据服务</h3>
+                        <p class="text-sm text-muted leading-relaxed">IP 曝光、农户收益、销售数据与用户画像可视化</p>
+                        <div class="mt-4 text-primary font-semibold text-sm flex items-center gap-2 group-hover:gap-3 transition-all">
+                            进入模块 <i class="fa fa-long-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- 卡片5 故事 -->
+                <div data-tab-target="more" class="tab-switcher-card group relative bg-white rounded-2xl overflow-hidden card-hover cursor-pointer">
+                    <div class="img-frame h-56">
+                        <img src="https://p3-doubao-search-sign.byteimg.com/labis/305416473045ccb75a2e29a356bfc4e0~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1792155819&x-signature=AsDYYzCoG73orUECCoFuKPh%2FMiQ%3D" alt="茶淀镇" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="display text-xs text-secondary-dark italic mb-1">Chapter 05</div>
+                        <h3 class="serif text-xl font-bold text-primary mb-2">故事馆 & 资讯</h3>
+                        <p class="text-sm text-muted leading-relaxed">农户故事、品牌资讯、三农动态与产业政策</p>
+                        <div class="mt-4 text-primary font-semibold text-sm flex items-center gap-2 group-hover:gap-3 transition-all">
+                            进入模块 <i class="fa fa-long-arrow-right"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- 卡片6 订阅 -->
+                <div class="relative rounded-2xl overflow-hidden bg-gradient-to-br from-primary to-primary-dark text-white p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="display text-xs text-secondary italic mb-1">Newsletter</div>
+                        <h3 class="serif text-xl font-bold mb-3">订阅茶淀简报</h3>
+                        <p class="text-white/80 text-sm leading-relaxed">第一时间获取新品上市、限时优惠与品牌动态</p>
+                    </div>
+                    <form id="heroSubscribe" class="mt-6 space-y-3">
+                        <input type="email" required placeholder="输入您的邮箱" class="w-full px-4 py-2.5 rounded-full bg-white/10 border border-white/30 text-white placeholder-white/50 focus:bg-white/20 focus:outline-none focus:border-secondary">
+                        <button type="submit" class="btn-gold w-full">立即订阅</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 品牌信条 -->
+    <section class="py-20 bg-gradient-to-b from-cream to-white relative overflow-hidden">
+        <div class="absolute -top-10 -right-10 w-72 h-72 rounded-full bg-primary/5 blur-3xl"></div>
+        <div class="absolute -bottom-10 -left-10 w-72 h-72 rounded-full bg-secondary/10 blur-3xl"></div>
+        <div class="container mx-auto px-4 lg:px-8 relative">
+            <div class="max-w-4xl mx-auto text-center reveal">
+                <i class="fa fa-quote-left text-secondary text-3xl mb-6 opacity-60"></i>
+                <p class="serif text-2xl md:text-3xl font-medium text-primary leading-relaxed">
+                    一颗葡萄，承载的不只是甜，<br>
+                    更是百年津沽水土的回声，<br>
+                    是数十位农户日夜守望的心血。
+                </p>
+                <div class="mt-8 eyebrow">— 茶淀玫瑰香品牌宣言 —</div>
+            </div>
+        </div>
+    </section>
+</div>
+
+
+<!-- ============== TAB: IP 展示 ============== -->
+<div id="tab-ip" class="tab-panel">
+    <!-- 模块标题 -->
+    <section class="py-16 bg-gradient-to-b from-cream to-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="flex items-end gap-6 mb-4">
+                <div class="chapter-num">I</div>
+                <div class="pb-2">
+                    <div class="eyebrow mb-1">Chapter 01 · Brand IP</div>
+                    <h2 class="serif text-4xl md:text-5xl font-bold text-primary">IP 展示</h2>
+                </div>
+            </div>
+            <p class="text-muted max-w-2xl">从品牌故事到形象塑造，从场景融合到项目成果，呈现茶淀玫瑰香完整的 IP 矩阵</p>
+        </div>
+    </section>
+
+    <!-- IP 故事馆 -->
+    <section class="py-16 lg:py-20 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="mb-10 reveal">
+                <div class="eyebrow mb-2">Our Story</div>
+                <h3 class="serif text-2xl md:text-3xl font-bold text-primary">IP 故事馆</h3>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+                <div class="bg-cream rounded-2xl overflow-hidden card-hover reveal">
+                    <div class="img-frame h-48">
+                        <img src="https://p3-doubao-search-sign.byteimg.com/labis/305416473045ccb75a2e29a356bfc4e0~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1792155819&x-signature=AsDYYzCoG73orUECCoFuKPh%2FMiQ%3D" alt="茶淀镇风景" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h4 class="serif text-xl font-bold mb-3 text-primary">茶淀镇的由来</h4>
+                        <p class="text-muted leading-relaxed text-sm">茶淀镇位于天津市滨海新区，因历史上是茶马古道的重要驿站而得名，这里的水土与气候造就了玫瑰香葡萄独特的风味。</p>
+                        <button data-action="open-article" data-article="origin" class="mt-4 text-primary font-semibold text-sm hover:text-secondary-dark transition-colors flex items-center gap-1">
+                            阅读全文 <i class="fa fa-long-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="bg-cream rounded-2xl overflow-hidden card-hover reveal">
+                    <div class="img-frame h-48">
+                        <img src="https://p3-doubao-search-sign.byteimg.com/labis/c442c816574ddd567c74ff3a5a63d4e9~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1792155819&x-signature=CZuVmHKHmv7hRImZ17y8w1qC1B8%3D" alt="玫瑰香历史" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h4 class="serif text-xl font-bold mb-3 text-primary">玫瑰香葡萄的历史</h4>
+                        <p class="text-muted leading-relaxed text-sm">玫瑰香葡萄在茶淀镇已有百年种植历史，从最初的少数几家农户到如今的规模化种植，见证了这片土地的变迁与发展。</p>
+                        <button data-action="open-article" data-article="history" class="mt-4 text-primary font-semibold text-sm hover:text-secondary-dark transition-colors flex items-center gap-1">
+                            阅读全文 <i class="fa fa-long-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="bg-cream rounded-2xl overflow-hidden card-hover reveal">
+                    <div class="img-frame h-48">
+                        <img src="https://p3-doubao-search-sign.byteimg.com/labis/00d10008e94468441f69e2b6faf4c37b~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1792155819&x-signature=zGf9XvRRfFe2N2RwFMHAIHhqK%2Bo%3D" alt="天津文化" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h4 class="serif text-xl font-bold mb-3 text-primary">津味文化融合</h4>
+                        <p class="text-muted leading-relaxed text-sm">茶淀玫瑰香葡萄与天津丰富的民俗文化相融合，成为天津特色农产品的代表之一，承载着浓郁的津味风情。</p>
+                        <button data-action="open-article" data-article="culture" class="mt-4 text-primary font-semibold text-sm hover:text-secondary-dark transition-colors flex items-center gap-1">
+                            阅读全文 <i class="fa fa-long-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IP形象展示（保留原图原内容） -->
+    <section class="py-16 lg:py-20 bg-gradient-to-b from-white to-cream">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="mb-10 reveal">
+                <div class="eyebrow mb-2">Visual Identity</div>
+                <h3 class="serif text-2xl md:text-3xl font-bold text-primary">IP 形象展示</h3>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden card-hover">
+                    <div class="bg-gradient-to-br from-primary/5 to-secondary/10 p-4">
+                        <img src="https://p6-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/super_tool/db99fb7850c34161baba6e4f64bf3527~tplv-a9rns2rl98-image.image?lk3s=8e244e95&rcl=20260419210306E3DDC5DD6356C2AA529E&rrcfp=f06b921b&x-expires=1779195842&x-signature=%2BzrJsoPiYxhPtL%2FbcLtmUrBz2nI%3D" alt="茶淀玫瑰香葡萄IP形象" class="w-full h-64 object-contain">
+                    </div>
+                    <div class="p-6">
+                        <h4 class="serif text-xl font-bold mb-2 text-primary">葡萄精灵</h4>
+                        <p class="text-muted text-sm leading-relaxed">茶淀玫瑰香葡萄的IP形象，融合了天津传统元素与现代设计，可爱活泼的形象深受大众喜爱。</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden card-hover">
+                    <div class="bg-gradient-to-br from-primary/5 to-secondary/10 p-4">
+                        <img src="https://p26-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/super_tool/29e042063b704f81b9aee400fb3678ba~tplv-a9rns2rl98-image.image?lk3s=8e244e95&rcl=20260419210306E3DDC5DD6356C2AA529E&rrcfp=f06b921b&x-expires=1779195849&x-signature=gI0lvTl1jTV%2BRt5BunguI5sgYOE%3D" alt="包装设计" class="w-full h-64 object-contain">
+                    </div>
+                    <div class="p-6">
+                        <h4 class="serif text-xl font-bold mb-2 text-primary">包装设计</h4>
+                        <p class="text-muted text-sm leading-relaxed">采用紫色和金色为主色调，融合天津城市元素与葡萄元素，设计现代简洁，彰显高端品质。</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden card-hover">
+                    <div class="p-6 h-full flex flex-col justify-center bg-gradient-to-br from-primary to-primary-dark text-white">
+                        <div class="eyebrow !text-secondary mb-2">Design Philosophy</div>
+                        <h4 class="serif text-xl font-bold mb-4">设计理念</h4>
+                        <ul class="space-y-3 text-sm text-white/85">
+                            <li class="flex gap-3"><i class="fa fa-leaf text-secondary mt-1"></i><span>融合天津传统文化元素，如杨柳青年画、泥人张等</span></li>
+                            <li class="flex gap-3"><i class="fa fa-leaf text-secondary mt-1"></i><span>突出玫瑰香葡萄的紫色外观和香甜特性</span></li>
+                            <li class="flex gap-3"><i class="fa fa-leaf text-secondary mt-1"></i><span>体现"津味"特色，强化地域品牌认知</span></li>
+                            <li class="flex gap-3"><i class="fa fa-leaf text-secondary mt-1"></i><span>采用现代设计语言，提升品牌时尚感</span></li>
+                            <li class="flex gap-3"><i class="fa fa-leaf text-secondary mt-1"></i><span>注重IP的可扩展性，便于后续衍生品开发</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 津味场景融合 -->
+    <section class="py-16 lg:py-20 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="mb-10 reveal">
+                <div class="eyebrow mb-2">Tianjin Fusion</div>
+                <h3 class="serif text-2xl md:text-3xl font-bold text-primary">津味场景融合</h3>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+                <div class="relative rounded-2xl overflow-hidden card-hover group h-80">
+                    <img src="https://p11-doubao-search-sign.byteimg.com/labis/3f36d4bb9fc5265b56cda378276dd029~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1792155819&x-signature=EeHNFKti8Py3cN9ACOrHvH7Z%2Bek%3D" alt="天津古文化街" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/60 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
+                        <div class="eyebrow !text-secondary mb-1 text-xs">Scene I</div>
+                        <h4 class="serif text-2xl font-bold mb-2">葡萄 + 天津小吃</h4>
+                        <p class="text-white/85 text-sm leading-relaxed">玫瑰香葡萄搭配煎饼果子、狗不理包子等天津特色小吃，打造独特的味觉体验。</p>
+                    </div>
+                </div>
+                <div class="relative rounded-2xl overflow-hidden card-hover group h-80">
+                    <img src="https://p11-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/super_tool/8b5894ea22ee4910923847919ffe83c5~tplv-a9rns2rl98-image.image?lk3s=8e244e95&rcl=20260419210306E3DDC5DD6356C2AA529E&rrcfp=f06b921b&x-expires=1779195846&x-signature=cIlkwn0ChHJwV6%2FOIA7kTY4%2BuzQ%3D" alt="葡萄采摘" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/60 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
+                        <div class="eyebrow !text-secondary mb-1 text-xs">Scene II</div>
+                        <h4 class="serif text-2xl font-bold mb-2">葡萄 + 乡村旅游</h4>
+                        <p class="text-white/85 text-sm leading-relaxed">茶淀镇葡萄采摘与乡村旅游联动，打造"采摘+观光+休闲"的一站式体验。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目成果 Timeline -->
+    <section class="py-16 lg:py-20 bg-gradient-to-b from-cream to-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="mb-12 reveal">
+                <div class="eyebrow mb-2">Project Milestones</div>
+                <h3 class="serif text-2xl md:text-3xl font-bold text-primary">项目成果展示</h3>
+            </div>
+            <div class="relative max-w-4xl mx-auto">
+                <div class="hidden md:block absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-secondary/20 via-primary/30 to-secondary/20"></div>
+                <!-- 节点 1 -->
+                <div class="relative md:grid md:grid-cols-2 md:gap-16 mb-12 reveal">
+                    <div class="md:text-right md:pr-8">
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-secondary/10">
+                            <div class="display text-xs italic text-secondary-dark mb-1 md:text-right">Stage 01</div>
+                            <h4 class="serif text-xl font-bold text-primary mb-2">IP 定位与核心价值确立</h4>
+                            <p class="text-muted text-sm leading-relaxed">确立"茶淀玫瑰香"品牌定位，提炼地域、文化、品质三大核心价值。</p>
+                        </div>
+                    </div>
+                    <div class="hidden md:block"></div>
+                    <div class="hidden md:block absolute left-1/2 top-6 -translate-x-1/2 timeline-dot"></div>
+                </div>
+                <!-- 节点 2 -->
+                <div class="relative md:grid md:grid-cols-2 md:gap-16 mb-12 reveal">
+                    <div class="hidden md:block"></div>
+                    <div class="md:pl-8">
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-secondary/10">
+                            <div class="display text-xs italic text-secondary-dark mb-1">Stage 02</div>
+                            <h4 class="serif text-xl font-bold text-primary mb-2">视觉识别系统设计完成</h4>
+                            <p class="text-muted text-sm leading-relaxed">完成 IP 形象、LOGO、包装视觉、延展物料等完整 VI 体系。</p>
+                        </div>
+                    </div>
+                    <div class="hidden md:block absolute left-1/2 top-6 -translate-x-1/2 timeline-dot"></div>
+                </div>
+                <!-- 节点 3 -->
+                <div class="relative md:grid md:grid-cols-2 md:gap-16 mb-12 reveal">
+                    <div class="md:text-right md:pr-8">
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-secondary/10">
+                            <div class="display text-xs italic text-secondary-dark mb-1 md:text-right">Stage 03</div>
+                            <h4 class="serif text-xl font-bold text-primary mb-2">助农交易平台上线</h4>
+                            <p class="text-muted text-sm leading-relaxed">产品体系搭建完成，50+ 农户入驻，开启线上直采通道。</p>
+                        </div>
+                    </div>
+                    <div class="hidden md:block"></div>
+                    <div class="hidden md:block absolute left-1/2 top-6 -translate-x-1/2 timeline-dot"></div>
+                </div>
+                <!-- 节点 4 -->
+                <div class="relative md:grid md:grid-cols-2 md:gap-16 reveal">
+                    <div class="hidden md:block"></div>
+                    <div class="md:pl-8">
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-secondary/10">
+                            <div class="display text-xs italic text-secondary-dark mb-1">Stage 04</div>
+                            <h4 class="serif text-xl font-bold text-primary mb-2">全渠道传播与裂变增长</h4>
+                            <p class="text-muted text-sm leading-relaxed">话题 #茶淀玫瑰香# 全网曝光破千万，带动农户收益显著提升。</p>
+                        </div>
+                    </div>
+                    <div class="hidden md:block absolute left-1/2 top-6 -translate-x-1/2 timeline-dot"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+
+<!-- ============== TAB: 助农交易 ============== -->
+<div id="tab-trade" class="tab-panel">
+    <!-- 模块标题 -->
+    <section class="py-16 bg-gradient-to-b from-cream to-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="flex items-end gap-6 mb-4">
+                <div class="chapter-num">II</div>
+                <div class="pb-2">
+                    <div class="eyebrow mb-1">Chapter 02 · Farmer Commerce</div>
+                    <h2 class="serif text-4xl md:text-5xl font-bold text-primary">助农交易</h2>
+                </div>
+            </div>
+            <p class="text-muted max-w-2xl">从田间到舌尖，让每一位合作农户的劳动都被看见，让每一颗葡萄都能溯源</p>
+        </div>
+    </section>
+
+    <!-- 农户展示 -->
+    <section class="py-16 lg:py-20 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="mb-10 reveal flex items-end justify-between flex-wrap gap-4">
+                <div>
+                    <div class="eyebrow mb-2">Our Farmers</div>
+                    <h3 class="serif text-2xl md:text-3xl font-bold text-primary">优质农户展示</h3>
+                </div>
+                <button class="btn-outline" data-action="view-more-farmers">查看全部农户</button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+                <!-- 农户 1 -->
+                <div class="bg-white rounded-2xl shadow-sm border border-secondary/10 overflow-hidden card-hover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-5">
+                            <div class="w-14 h-14 rounded-full bg-gradient-to-br from-primary to-primary-dark flex items-center justify-center text-secondary text-xl font-bold serif mr-4 ring-2 ring-secondary/30">张</div>
+                            <div>
+                                <h4 class="serif text-lg font-bold text-primary">张大爷的葡萄园</h4>
+                                <p class="text-muted text-xs">种植规模: 20 亩</p>
+                            </div>
+                        </div>
+                        <div class="space-y-2 mb-4 text-sm text-muted">
+                            <div class="flex items-center gap-2"><i class="fa fa-map-marker text-secondary-dark w-4"></i>产地: 天津茶淀镇</div>
+                            <div class="flex items-center gap-2"><i class="fa fa-calendar text-secondary-dark w-4"></i>采摘: 8月 — 10月</div>
+                            <div class="flex items-center gap-2"><i class="fa fa-certificate text-secondary-dark w-4"></i>认证: 绿色食品</div>
+                        </div>
+                        <div class="img-frame rounded-lg h-40 mb-4">
+                            <img src="https://p3-doubao-search-sign.byteimg.com/ecom-shop-material/jpeg_m_fd9cf601fffa580569dc1e27bd4d41ad_sx_252673_www1096-1096~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1792155819&x-signature=yB3lOxNqvmmizOSDgvLC6AVK4b8%3D" alt="张大爷葡萄园" class="w-full h-full object-cover">
+                        </div>
+                        <button data-action="view-farm" data-farm="张大爷的葡萄园" class="btn-primary w-full">查看产品</button>
+                    </div>
+                </div>
+                <!-- 农户 2 -->
+                <div class="bg-white rounded-2xl shadow-sm border border-secondary/10 overflow-hidden card-hover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-5">
+                            <div class="w-14 h-14 rounded-full bg-gradient-to-br from-primary to-primary-dark flex items-center justify-center text-secondary text-xl font-bold serif mr-4 ring-2 ring-secondary/30">李</div>
+                            <div>
+                                <h4 class="serif text-lg font-bold text-primary">李家庄合作社</h4>
+                                <p class="text-muted text-xs">种植规模: 50 亩</p>
+                            </div>
+                        </div>
+                        <div class="space-y-2 mb-4 text-sm text-muted">
+                            <div class="flex items-center gap-2"><i class="fa fa-map-marker text-secondary-dark w-4"></i>产地: 天津茶淀镇</div>
+                            <div class="flex items-center gap-2"><i class="fa fa-calendar text-secondary-dark w-4"></i>采摘: 7月 — 10月</div>
+                            <div class="flex items-center gap-2"><i class="fa fa-certificate text-secondary-dark w-4"></i>认证: 有机认证</div>
+                        </div>
+                        <div class="img-frame rounded-lg h-40 mb-4">
+                            <img src="https://p3-doubao-search-sign.byteimg.com/labis/305416473045ccb75a2e29a356bfc4e0~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1792155819&x-signature=AsDYYzCoG73orUECCoFuKPh%2FMiQ%3D" alt="李家庄合作社" class="w-full h-full object-cover">
+                        </div>
+                        <button data-action="view-farm" data-farm="李家庄合作社" class="btn-primary w-full">查看产品</button>
+                    </div>
+                </div>
+                <!-- 农户 3 -->
+                <div class="bg-white rounded-2xl shadow-sm border border-secondary/10 overflow-hidden card-hover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-5">
+                            <div class="w-14 h-14 rounded-full bg-gradient-to-br from-primary to-primary-dark flex items-center justify-center text-secondary text-xl font-bold serif mr-4 ring-2 ring-secondary/30">王</div>
+                            <div>
+                                <h4 class="serif text-lg font-bold text-primary">王氏果园</h4>
+                                <p class="text-muted text-xs">种植规模: 15 亩</p>
+                            </div>
+                        </div>
+                        <div class="space-y-2 mb-4 text-sm text-muted">
+                            <div class="flex items-center gap-2"><i class="fa fa-map-marker text-secondary-dark w-4"></i>产地: 天津茶淀镇</div>
+                            <div class="flex items-center gap-2"><i class="fa fa-calendar text-secondary-dark w-4"></i>采摘: 8月 — 11月</div>
+                            <div class="flex items-center gap-2"><i class="fa fa-certificate text-secondary-dark w-4"></i>认证: 绿色食品</div>
+                        </div>
+                        <div class="img-frame rounded-lg h-40 mb-4">
+                            <img src="https://p11-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/super_tool/8b5894ea22ee4910923847919ffe83c5~tplv-a9rns2rl98-image.image?lk3s=8e244e95&rcl=20260419210306E3DDC5DD6356C2AA529E&rrcfp=f06b921b&x-expires=1779195846&x-signature=cIlkwn0ChHJwV6%2FOIA7kTY4%2BuzQ%3D" alt="王氏果园" class="w-full h-full object-cover">
+                        </div>
+                        <button data-action="view-farm" data-farm="王氏果园" class="btn-primary w-full">查看产品</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 产品体系 -->
+    <section class="py-16 lg:py-20 bg-gradient-to-b from-white to-cream">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="mb-8 reveal">
+                <div class="eyebrow mb-2">Product Series</div>
+                <h3 class="serif text-2xl md:text-3xl font-bold text-primary">产品体系</h3>
+            </div>
+            <!-- 产品分类 -->
+            <div class="flex flex-wrap gap-3 mb-8">
+                <button class="pill active" data-category="all">全部产品</button>
+                <button class="pill" data-category="fresh">新鲜葡萄</button>
+                <button class="pill" data-category="derived">衍生产品</button>
+                <button class="pill" data-category="ip">IP 周边</button>
+            </div>
+            <!-- 产品网格 -->
+            <div id="productGrid" class="grid grid-cols-2 md:grid-cols-4 gap-5"></div>
+            <div class="mt-10 text-center">
+                <button class="btn-outline" data-action="view-more-products">查看更多产品</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 交易保障 -->
+    <section class="py-16 lg:py-20 bg-primary text-white relative overflow-hidden">
+        <div class="absolute -top-20 -left-20 w-80 h-80 rounded-full bg-secondary/10 blur-3xl"></div>
+        <div class="absolute -bottom-20 -right-20 w-80 h-80 rounded-full bg-secondary/10 blur-3xl"></div>
+        <div class="container mx-auto px-4 lg:px-8 relative">
+            <div class="text-center mb-12 reveal">
+                <div class="eyebrow !text-secondary mb-2">Trade Guarantee</div>
+                <h3 class="serif text-2xl md:text-3xl font-bold">交易保障</h3>
+                <p class="text-white/70 mt-3 max-w-xl mx-auto">全程保驾护航，让买卖双方都安心</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 mb-12">
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-7 text-center backdrop-blur-sm card-hover">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-secondary/20 flex items-center justify-center">
+                        <i class="fa fa-shield text-secondary text-2xl"></i>
+                    </div>
+                    <h4 class="serif text-xl font-bold mb-2">品质保障</h4>
+                    <p class="text-white/75 text-sm leading-relaxed">严格筛选优质农户，产品均通过绿色食品或有机认证</p>
+                </div>
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-7 text-center backdrop-blur-sm card-hover">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-secondary/20 flex items-center justify-center">
+                        <i class="fa fa-lock text-secondary text-2xl"></i>
+                    </div>
+                    <h4 class="serif text-xl font-bold mb-2">资金安全</h4>
+                    <p class="text-white/75 text-sm leading-relaxed">平台担保交易，确认收货后资金才会结算给农户</p>
+                </div>
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-7 text-center backdrop-blur-sm card-hover">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-secondary/20 flex items-center justify-center">
+                        <i class="fa fa-truck text-secondary text-2xl"></i>
+                    </div>
+                    <h4 class="serif text-xl font-bold mb-2">冷链直达</h4>
+                    <p class="text-white/75 text-sm leading-relaxed">48 小时冷链配送，从基地直达餐桌，新鲜不打折</p>
+                </div>
+            </div>
+            <div class="max-w-2xl mx-auto bg-white/5 border border-secondary/30 rounded-2xl p-8 backdrop-blur-sm reveal">
+                <div class="text-center">
+                    <h4 class="serif text-xl font-bold mb-2">批量采购询价</h4>
+                    <p class="text-white/75 text-sm mb-5">企业客户、商超渠道、礼品定制专属通道</p>
+                    <button onclick="openModal('batch')" class="btn-gold">
+                        <i class="fa fa-file-text-o mr-2"></i>提交询价
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 全程溯源 -->
+    <section class="py-16 lg:py-20 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="mb-10 reveal">
+                <div class="eyebrow mb-2">Traceability</div>
+                <h3 class="serif text-2xl md:text-3xl font-bold text-primary">全程溯源</h3>
+            </div>
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <div class="reveal">
+                    <p class="text-muted leading-relaxed mb-6">扫描每一盒葡萄包装上的溯源二维码，即可查看该串葡萄从种植、采摘、质检、包装到物流的全部环节。</p>
+                    <ul class="space-y-4">
+                        <li class="flex gap-4">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center flex-shrink-0 serif font-bold">1</div>
+                            <div>
+                                <h5 class="serif font-bold text-primary">种植记录</h5>
+                                <p class="text-sm text-muted">土壤检测、施肥记录、农药使用情况完整公开</p>
+                            </div>
+                        </li>
+                        <li class="flex gap-4">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center flex-shrink-0 serif font-bold">2</div>
+                            <div>
+                                <h5 class="serif font-bold text-primary">质检报告</h5>
+                                <p class="text-sm text-muted">第三方权威机构农残、糖度、重金属检测报告</p>
+                            </div>
+                        </li>
+                        <li class="flex gap-4">
+                            <div class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center flex-shrink-0 serif font-bold">3</div>
+                            <div>
+                                <h5 class="serif font-bold text-primary">物流追踪</h5>
+                                <p class="text-sm text-muted">冷链温度实时监控，出库、中转、签收全链条可查</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="flex justify-center reveal">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-secondary/20 blur-3xl rounded-full"></div>
+                        <div class="relative bg-white p-8 rounded-3xl shadow-2xl border border-secondary/20">
+                            <div class="w-56 h-56 bg-gradient-to-br from-primary to-primary-dark rounded-2xl p-4 flex items-center justify-center">
+                                <svg viewBox="0 0 100 100" class="w-full h-full">
+                                    <rect x="0" y="0" width="100" height="100" fill="#FAF6EF" rx="4"/>
+                                    <!-- 简易 QR 样式 -->
+                                    <g fill="#1A0B2E">
+                                        <rect x="5" y="5" width="20" height="20"/>
+                                        <rect x="75" y="5" width="20" height="20"/>
+                                        <rect x="5" y="75" width="20" height="20"/>
+                                        <rect x="10" y="10" width="10" height="10" fill="#FAF6EF"/>
+                                        <rect x="80" y="10" width="10" height="10" fill="#FAF6EF"/>
+                                        <rect x="10" y="80" width="10" height="10" fill="#FAF6EF"/>
+                                        <rect x="13" y="13" width="4" height="4"/>
+                                        <rect x="83" y="13" width="4" height="4"/>
+                                        <rect x="13" y="83" width="4" height="4"/>
+                                    </g>
+                                    <g fill="#5B1D85">
+                                        <rect x="30" y="8" width="4" height="4"/><rect x="38" y="8" width="4" height="4"/><rect x="46" y="8" width="8" height="4"/><rect x="58" y="8" width="4" height="4"/><rect x="66" y="8" width="4" height="4"/>
+                                        <rect x="30" y="16" width="8" height="4"/><rect x="42" y="16" width="4" height="4"/><rect x="50" y="16" width="4" height="4"/><rect x="58" y="16" width="8" height="4"/>
+                                        <rect x="8" y="30" width="4" height="4"/><rect x="16" y="30" width="4" height="4"/><rect x="24" y="30" width="8" height="4"/><rect x="36" y="30" width="4" height="4"/><rect x="44" y="30" width="4" height="4"/><rect x="52" y="30" width="8" height="4"/><rect x="64" y="30" width="4" height="4"/><rect x="72" y="30" width="4" height="4"/><rect x="80" y="30" width="4" height="4"/><rect x="88" y="30" width="4" height="4"/>
+                                        <rect x="8" y="38" width="8" height="4"/><rect x="20" y="38" width="4" height="4"/><rect x="28" y="38" width="4" height="4"/><rect x="36" y="38" width="8" height="4"/><rect x="48" y="38" width="4" height="4"/><rect x="56" y="38" width="4" height="4"/><rect x="68" y="38" width="8" height="4"/><rect x="80" y="38" width="4" height="4"/><rect x="88" y="38" width="4" height="4"/>
+                                        <rect x="12" y="46" width="4" height="4"/><rect x="20" y="46" width="8" height="4"/><rect x="32" y="46" width="4" height="4"/><rect x="40" y="46" width="4" height="4"/><rect x="48" y="46" width="8" height="4"/><rect x="60" y="46" width="4" height="4"/><rect x="68" y="46" width="4" height="4"/><rect x="76" y="46" width="4" height="4"/><rect x="84" y="46" width="8" height="4"/>
+                                        <rect x="8" y="54" width="4" height="4"/><rect x="16" y="54" width="4" height="4"/><rect x="24" y="54" width="8" height="4"/><rect x="36" y="54" width="4" height="4"/><rect x="44" y="54" width="8" height="4"/><rect x="56" y="54" width="4" height="4"/><rect x="64" y="54" width="4" height="4"/><rect x="72" y="54" width="8" height="4"/><rect x="84" y="54" width="4" height="4"/>
+                                        <rect x="12" y="62" width="8" height="4"/><rect x="24" y="62" width="4" height="4"/><rect x="32" y="62" width="4" height="4"/><rect x="40" y="62" width="8" height="4"/><rect x="52" y="62" width="4" height="4"/><rect x="60" y="62" width="8" height="4"/><rect x="72" y="62" width="4" height="4"/><rect x="80" y="62" width="4" height="4"/><rect x="88" y="62" width="4" height="4"/>
+                                        <rect x="30" y="75" width="4" height="4"/><rect x="38" y="75" width="8" height="4"/><rect x="50" y="75" width="4" height="4"/><rect x="58" y="75" width="8" height="4"/><rect x="70" y="75" width="4" height="4"/><rect x="78" y="75" width="4" height="4"/><rect x="86" y="75" width="4" height="4"/>
+                                        <rect x="30" y="83" width="8" height="4"/><rect x="42" y="83" width="4" height="4"/><rect x="50" y="83" width="8" height="4"/><rect x="62" y="83" width="4" height="4"/><rect x="70" y="83" width="4" height="4"/><rect x="78" y="83" width="8" height="4"/><rect x="90" y="83" width="4" height="4"/>
+                                        <rect x="30" y="91" width="4" height="4"/><rect x="38" y="91" width="4" height="4"/><rect x="48" y="91" width="8" height="4"/><rect x="60" y="91" width="4" height="4"/><rect x="68" y="91" width="8" height="4"/><rect x="80" y="91" width="4" height="4"/><rect x="88" y="91" width="4" height="4"/>
+                                    </g>
+                                </svg>
+                            </div>
+                            <div class="text-center mt-4">
+                                <div class="eyebrow mb-1">Scan to Trace</div>
+                                <div class="serif font-bold text-primary">扫码溯源</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+
+<!-- ============== TAB: 互动推广 ============== -->
+<div id="tab-promote" class="tab-panel">
+    <section class="py-16 bg-gradient-to-b from-cream to-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="flex items-end gap-6 mb-4">
+                <div class="chapter-num">III</div>
+                <div class="pb-2">
+                    <div class="eyebrow mb-1">Chapter 03 · Engage & Share</div>
+                    <h2 class="serif text-4xl md:text-5xl font-bold text-primary">互动推广</h2>
+                </div>
+            </div>
+            <p class="text-muted max-w-2xl">让每一位消费者都能参与品牌传播，一起把津味甜蜜带给更多人</p>
+        </div>
+    </section>
+
+    <!-- 话题广场 -->
+    <section class="py-16 lg:py-20 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="mb-10 reveal">
+                <div class="eyebrow mb-2">Topic Square</div>
+                <h3 class="serif text-2xl md:text-3xl font-bold text-primary">话题广场</h3>
+            </div>
+            <div class="grid md:grid-cols-3 gap-5">
+                <div class="bg-gradient-to-br from-primary to-primary-dark text-white rounded-2xl p-6 card-hover">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="text-secondary serif font-bold text-lg">#</div>
+                        <span class="text-xs bg-secondary/20 text-secondary px-2 py-1 rounded-full">HOT</span>
+                    </div>
+                    <h4 class="serif text-xl font-bold mb-2">#茶淀玫瑰香开园季</h4>
+                    <p class="text-white/75 text-sm mb-4 leading-relaxed">分享你的采摘瞬间，赢取年度品鉴礼盒</p>
+                    <div class="flex items-center justify-between text-xs text-white/60 mb-4">
+                        <span><i class="fa fa-eye mr-1"></i>阅读 1280w</span>
+                        <span><i class="fa fa-comments-o mr-1"></i>讨论 3.2w</span>
+                    </div>
+                    <button data-action="join-topic" data-topic="茶淀玫瑰香开园季" class="btn-gold w-full !py-2 !text-sm">参与话题</button>
+                </div>
+                <div class="bg-white border border-secondary/20 rounded-2xl p-6 card-hover">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="text-primary serif font-bold text-lg">#</div>
+                        <span class="text-xs bg-primary/10 text-primary px-2 py-1 rounded-full">NEW</span>
+                    </div>
+                    <h4 class="serif text-xl font-bold mb-2 text-primary">#津味甜蜜食谱</h4>
+                    <p class="text-muted text-sm mb-4 leading-relaxed">玫瑰香葡萄的百种吃法，等你来解锁</p>
+                    <div class="flex items-center justify-between text-xs text-muted mb-4">
+                        <span><i class="fa fa-eye mr-1"></i>阅读 560w</span>
+                        <span><i class="fa fa-comments-o mr-1"></i>讨论 1.8w</span>
+                    </div>
+                    <button data-action="join-topic" data-topic="津味甜蜜食谱" class="btn-outline w-full !py-2 !text-sm">参与话题</button>
+                </div>
+                <div class="bg-white border border-secondary/20 rounded-2xl p-6 card-hover">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="text-primary serif font-bold text-lg">#</div>
+                        <span class="text-xs bg-secondary/20 text-secondary-dark px-2 py-1 rounded-full">专题</span>
+                    </div>
+                    <h4 class="serif text-xl font-bold mb-2 text-primary">#农户故事接力</h4>
+                    <p class="text-muted text-sm mb-4 leading-relaxed">每一串葡萄背后都有一个动人故事</p>
+                    <div class="flex items-center justify-between text-xs text-muted mb-4">
+                        <span><i class="fa fa-eye mr-1"></i>阅读 320w</span>
+                        <span><i class="fa fa-comments-o mr-1"></i>讨论 9k</span>
+                    </div>
+                    <button data-action="join-topic" data-topic="农户故事接力" class="btn-outline w-full !py-2 !text-sm">参与话题</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 直播预告 -->
+    <section class="py-16 lg:py-20 bg-gradient-to-b from-white to-cream">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="mb-10 reveal">
+                <div class="eyebrow mb-2">Livestream</div>
+                <h3 class="serif text-2xl md:text-3xl font-bold text-primary">直播预告</h3>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-secondary/10 card-hover">
+                    <div class="img-frame h-44 relative">
+                        <img src="https://p11-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/super_tool/8b5894ea22ee4910923847919ffe83c5~tplv-a9rns2rl98-image.image?lk3s=8e244e95&rcl=20260419210306E3DDC5DD6356C2AA529E&rrcfp=f06b921b&x-expires=1779195846&x-signature=cIlkwn0ChHJwV6%2FOIA7kTY4%2BuzQ%3D" alt="农户直播" class="w-full h-full object-cover">
+                        <div class="absolute top-3 left-3 bg-red-500 text-white text-xs px-2 py-1 rounded-full flex items-center"><span class="live-dot"></span>LIVE</div>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="serif font-bold text-primary mb-1">走进张大爷的葡萄园</h4>
+                        <p class="text-muted text-xs mb-3">今日 20:00 — 21:00</p>
+                        <button data-action="enter-live" data-live="张大爷的葡萄园" class="btn-primary w-full !py-2 !text-sm">立即观看</button>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-secondary/10 card-hover">
+                    <div class="img-frame h-44 relative">
+                        <img src="https://p6-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/super_tool/db99fb7850c34161baba6e4f64bf3527~tplv-a9rns2rl98-image.image?lk3s=8e244e95&rcl=20260419210306E3DDC5DD6356C2AA529E&rrcfp=f06b921b&x-expires=1779195842&x-signature=%2BzrJsoPiYxhPtL%2FbcLtmUrBz2nI%3D" alt="IP推广直播" class="w-full h-full object-contain bg-gradient-to-br from-primary/5 to-secondary/10">
+                        <div class="absolute top-3 left-3 bg-secondary text-ink text-xs px-2 py-1 rounded-full font-bold">预告</div>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="serif font-bold text-primary mb-1">葡萄精灵 IP 新品发布</h4>
+                        <p class="text-muted text-xs mb-3">本周六 19:30</p>
+                        <button data-action="remind-live" data-live="葡萄精灵 IP 新品发布" class="btn-outline w-full !py-2 !text-sm">预约提醒</button>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-secondary/10 card-hover">
+                    <div class="img-frame h-44 relative">
+                        <img src="https://p3-doubao-search-sign.byteimg.com/ecom-shop-material/jpeg_m_fd9cf601fffa580569dc1e27bd4d41ad_sx_252673_www1096-1096~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1792155819&x-signature=yB3lOxNqvmmizOSDgvLC6AVK4b8%3D" alt="科普直播" class="w-full h-full object-cover">
+                        <div class="absolute top-3 left-3 bg-secondary text-ink text-xs px-2 py-1 rounded-full font-bold">预告</div>
+                    </div>
+                    <div class="p-5">
+                        <h4 class="serif font-bold text-primary mb-1">玫瑰香葡萄种植科普</h4>
+                        <p class="text-muted text-xs mb-3">下周三 20:00</p>
+                        <button data-action="remind-live" data-live="玫瑰香葡萄种植科普" class="btn-outline w-full !py-2 !text-sm">预约提醒</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 采摘预约 + 分享裂变 -->
+    <section class="py-16 lg:py-20 bg-cream">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 采摘预约 -->
+                <div class="bg-gradient-to-br from-primary to-primary-dark text-white rounded-2xl p-8 shadow-xl reveal">
+                    <div class="eyebrow !text-secondary mb-2">Pick & Taste</div>
+                    <h3 class="serif text-2xl font-bold mb-2">采摘预约</h3>
+                    <p class="text-white/70 text-sm mb-6">亲临茶淀，体验从藤到口的新鲜</p>
+                    <form id="pickForm" class="space-y-4">
+                        <div>
+                            <label class="text-xs text-secondary mb-1 block">姓名</label>
+                            <input type="text" required class="w-full px-4 py-2.5 rounded-lg bg-white/10 border border-white/20 text-white placeholder-white/40 focus:border-secondary focus:outline-none" placeholder="请输入您的姓名">
+                        </div>
+                        <div>
+                            <label class="text-xs text-secondary mb-1 block">手机号</label>
+                            <input type="tel" required pattern="[0-9]{11}" class="w-full px-4 py-2.5 rounded-lg bg-white/10 border border-white/20 text-white placeholder-white/40 focus:border-secondary focus:outline-none" placeholder="11位手机号">
+                        </div>
+                        <div class="grid grid-cols-2 gap-3">
+                            <div>
+                                <label class="text-xs text-secondary mb-1 block">预约日期</label>
+                                <input type="date" required class="w-full px-4 py-2.5 rounded-lg bg-white/10 border border-white/20 text-white focus:border-secondary focus:outline-none">
+                            </div>
+                            <div>
+                                <label class="text-xs text-secondary mb-1 block">人数</label>
+                                <select required class="w-full px-4 py-2.5 rounded-lg bg-white/10 border border-white/20 text-white focus:border-secondary focus:outline-none">
+                                    <option value="" class="bg-primary">请选择</option>
+                                    <option value="1-2" class="bg-primary">1-2 人</option>
+                                    <option value="3-5" class="bg-primary">3-5 人</option>
+                                    <option value="6-10" class="bg-primary">6-10 人</option>
+                                    <option value="10+" class="bg-primary">10 人以上</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-gold w-full">
+                            <i class="fa fa-calendar-check-o mr-2"></i>提交预约
+                        </button>
+                    </form>
+                </div>
+                <!-- 分享裂变 -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm border border-secondary/10 reveal flex flex-col">
+                    <div class="eyebrow mb-2">Invite & Earn</div>
+                    <h3 class="serif text-2xl font-bold mb-2 text-primary">分享裂变</h3>
+                    <p class="text-muted text-sm mb-6">好友通过您的邀请码下单，您将获得 10% 购物金返还</p>
+                    <div class="bg-cream border-2 border-dashed border-secondary/40 rounded-xl p-6 mb-6 flex-1">
+                        <div class="flex items-center justify-between mb-4">
+                            <div>
+                                <div class="text-xs text-muted mb-1">您的专属邀请码</div>
+                                <div class="serif text-2xl font-bold text-primary tracking-wider" id="inviteCode">CHADIAN-2026</div>
+                            </div>
+                            <button data-action="copy-invite" class="btn-outline !py-2 !px-4 !text-sm">
+                                <i class="fa fa-copy mr-1"></i>复制
+                            </button>
+                        </div>
+                        <div class="flex items-center gap-3 pt-4 border-t border-secondary/20">
+                            <div class="text-xs text-muted">已邀请</div>
+                            <div class="serif font-bold text-primary text-lg">8</div>
+                            <div class="text-xs text-muted">位好友 · 累计返佣</div>
+                            <div class="serif font-bold text-secondary-dark">¥ 126</div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-4 gap-3">
+                        <button data-action="share" data-channel="wechat" class="flex flex-col items-center gap-1 p-3 rounded-xl hover:bg-cream transition-colors">
+                            <div class="w-11 h-11 rounded-full bg-green-500 flex items-center justify-center text-white"><i class="fa fa-wechat"></i></div>
+                            <span class="text-xs text-muted">微信</span>
+                        </button>
+                        <button data-action="share" data-channel="weibo" class="flex flex-col items-center gap-1 p-3 rounded-xl hover:bg-cream transition-colors">
+                            <div class="w-11 h-11 rounded-full bg-red-500 flex items-center justify-center text-white"><i class="fa fa-weibo"></i></div>
+                            <span class="text-xs text-muted">微博</span>
+                        </button>
+                        <button data-action="share" data-channel="qq" class="flex flex-col items-center gap-1 p-3 rounded-xl hover:bg-cream transition-colors">
+                            <div class="w-11 h-11 rounded-full bg-blue-500 flex items-center justify-center text-white"><i class="fa fa-qq"></i></div>
+                            <span class="text-xs text-muted">QQ</span>
+                        </button>
+                        <button data-action="share" data-channel="link" class="flex flex-col items-center gap-1 p-3 rounded-xl hover:bg-cream transition-colors">
+                            <div class="w-11 h-11 rounded-full bg-primary flex items-center justify-center text-white"><i class="fa fa-link"></i></div>
+                            <span class="text-xs text-muted">链接</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+
+<!-- ============== TAB: 数据服务 ============== -->
+<div id="tab-data" class="tab-panel">
+    <section class="py-16 bg-gradient-to-b from-cream to-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="flex items-end gap-6 mb-4">
+                <div class="chapter-num">IV</div>
+                <div class="pb-2">
+                    <div class="eyebrow mb-1">Chapter 04 · Data Insights</div>
+                    <h2 class="serif text-4xl md:text-5xl font-bold text-primary">数据服务</h2>
+                </div>
+            </div>
+            <p class="text-muted max-w-2xl">IP 曝光、交易数据、用户画像，用数据说话，让每个决策都有依据</p>
+        </div>
+    </section>
+
+    <!-- KPI -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-gradient-to-br from-primary to-primary-dark text-white p-6 rounded-2xl">
+                    <div class="eyebrow !text-secondary text-xs mb-1">IP Exposure</div>
+                    <div class="display text-4xl font-semibold mb-1 gold-text">2160<span class="text-xl">w</span></div>
+                    <div class="text-white/70 text-xs">累计 IP 曝光量 ↑ 32%</div>
+                </div>
+                <div class="bg-white border border-secondary/20 p-6 rounded-2xl">
+                    <div class="eyebrow text-xs mb-1">GMV</div>
+                    <div class="display text-4xl font-semibold mb-1 text-primary">1250<span class="text-xl">万</span></div>
+                    <div class="text-muted text-xs">年度交易总额 ↑ 48%</div>
+                </div>
+                <div class="bg-white border border-secondary/20 p-6 rounded-2xl">
+                    <div class="eyebrow text-xs mb-1">Farmers</div>
+                    <div class="display text-4xl font-semibold mb-1 text-primary">52</div>
+                    <div class="text-muted text-xs">签约农户 · 人均增收 ¥ 2.4w</div>
+                </div>
+                <div class="bg-white border border-secondary/20 p-6 rounded-2xl">
+                    <div class="eyebrow text-xs mb-1">Repurchase</div>
+                    <div class="display text-4xl font-semibold mb-1 text-primary">38<span class="text-xl">%</span></div>
+                    <div class="text-muted text-xs">老客复购率 ↑ 11%</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 图表 -->
+    <section class="py-16 lg:py-20 bg-gradient-to-b from-white to-cream">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-secondary/10">
+                    <div class="flex justify-between items-end mb-4">
+                        <div>
+                            <div class="eyebrow mb-1 text-xs">Monthly Trend</div>
+                            <h4 class="serif font-bold text-primary">近 12 个月销售趋势</h4>
+                        </div>
+                        <span class="text-xs text-muted">单位: 万元</span>
+                    </div>
+                    <div style="height:260px;"><canvas id="chartSales"></canvas></div>
+                </div>
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-secondary/10">
+                    <div class="flex justify-between items-end mb-4">
+                        <div>
+                            <div class="eyebrow mb-1 text-xs">Product Mix</div>
+                            <h4 class="serif font-bold text-primary">产品销售占比</h4>
+                        </div>
+                        <span class="text-xs text-muted">本季度</span>
+                    </div>
+                    <div style="height:260px;"><canvas id="chartMix"></canvas></div>
+                </div>
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-secondary/10">
+                    <div class="flex justify-between items-end mb-4">
+                        <div>
+                            <div class="eyebrow mb-1 text-xs">Age Distribution</div>
+                            <h4 class="serif font-bold text-primary">用户年龄分布</h4>
+                        </div>
+                        <span class="text-xs text-muted">核心人群</span>
+                    </div>
+                    <div style="height:260px;"><canvas id="chartAge"></canvas></div>
+                </div>
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-secondary/10">
+                    <div class="flex justify-between items-end mb-4">
+                        <div>
+                            <div class="eyebrow mb-1 text-xs">Regional Ranking</div>
+                            <h4 class="serif font-bold text-primary">地域销售 TOP5</h4>
+                        </div>
+                        <span class="text-xs text-muted">单位: 订单数</span>
+                    </div>
+                    <div style="height:260px;"><canvas id="chartRegion"></canvas></div>
+                </div>
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-secondary/10 lg:col-span-2">
+                    <div class="flex justify-between items-end mb-4">
+                        <div>
+                            <div class="eyebrow mb-1 text-xs">Brand Radar</div>
+                            <h4 class="serif font-bold text-primary">品牌维度综合评分</h4>
+                        </div>
+                        <span class="text-xs text-muted">满分 100</span>
+                    </div>
+                    <div style="height:300px;"><canvas id="chartRadar"></canvas></div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<!-- ============== TAB: 故事馆 & 资讯 ============== -->
+<div id="tab-more" class="tab-panel">
+    <section class="py-16 bg-gradient-to-b from-cream to-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="flex items-end gap-6 mb-4">
+                <div class="chapter-num">V</div>
+                <div class="pb-2">
+                    <div class="eyebrow mb-1">Chapter 05 · Stories & News</div>
+                    <h2 class="serif text-4xl md:text-5xl font-bold text-primary">故事馆 & 资讯</h2>
+                </div>
+            </div>
+            <p class="text-muted max-w-2xl">每一位农户都有一段值得被讲述的故事，每一份资讯都关乎产业的未来</p>
+        </div>
+    </section>
+
+    <!-- 故事 -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="mb-10 reveal">
+                <div class="eyebrow mb-2">Farmer Stories</div>
+                <h3 class="serif text-2xl md:text-3xl font-bold text-primary">农户故事</h3>
+            </div>
+            <div class="grid md:grid-cols-2 gap-6 lg:gap-8">
+                <div class="bg-cream rounded-2xl overflow-hidden card-hover">
+                    <div class="img-frame h-56">
+                        <img src="https://p3-doubao-search-sign.byteimg.com/labis/305416473045ccb75a2e29a356bfc4e0~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1792155819&x-signature=AsDYYzCoG73orUECCoFuKPh%2FMiQ%3D" alt="张大爷的故事" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="eyebrow mb-1 text-xs">Story 01</div>
+                        <h4 class="serif text-xl font-bold text-primary mb-2">张大爷的葡萄梦</h4>
+                        <p class="text-muted text-sm leading-relaxed mb-4">张大爷种了一辈子葡萄，从父辈手中接过果园，他说：玫瑰香不只是味道，是一代人的念想。</p>
+                        <button data-action="open-article" data-article="story-zhang" class="text-primary font-semibold text-sm hover:text-secondary-dark flex items-center gap-1">
+                            阅读全文 <i class="fa fa-long-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="bg-cream rounded-2xl overflow-hidden card-hover">
+                    <div class="img-frame h-56">
+                        <img src="https://p11-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/super_tool/8b5894ea22ee4910923847919ffe83c5~tplv-a9rns2rl98-image.image?lk3s=8e244e95&rcl=20260419210306E3DDC5DD6356C2AA529E&rrcfp=f06b921b&x-expires=1779195846&x-signature=cIlkwn0ChHJwV6%2FOIA7kTY4%2BuzQ%3D" alt="李家庄合作社" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="eyebrow mb-1 text-xs">Story 02</div>
+                        <h4 class="serif text-xl font-bold text-primary mb-2">李家庄合作社的蜕变</h4>
+                        <p class="text-muted text-sm leading-relaxed mb-4">从散户到合作社，李家庄的故事是茶淀产业升级的缩影，50 亩田地背后是几十户农人的生计。</p>
+                        <button data-action="open-article" data-article="story-li" class="text-primary font-semibold text-sm hover:text-secondary-dark flex items-center gap-1">
+                            阅读全文 <i class="fa fa-long-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 资讯列表 -->
+    <section class="py-16 bg-gradient-to-b from-white to-cream">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="mb-10 reveal">
+                <div class="eyebrow mb-2">Latest News</div>
+                <h3 class="serif text-2xl md:text-3xl font-bold text-primary">品牌资讯</h3>
+            </div>
+            <div class="max-w-3xl mx-auto space-y-4">
+                <a href="#" data-action="open-article" data-article="news-1" class="flex gap-4 p-5 bg-white rounded-2xl border border-secondary/10 card-hover group">
+                    <div class="w-24 h-24 rounded-lg img-frame flex-shrink-0">
+                        <img src="https://p3-doubao-search-sign.byteimg.com/labis/6e7205d94362ce39737dc6320de49272~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1792155819&x-signature=HJQ0J4NSaUR2RUe7j65GeQ35dDk%3D" alt="新品" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex items-center gap-2 mb-1 text-xs">
+                            <span class="bg-primary/10 text-primary px-2 py-0.5 rounded">品牌动态</span>
+                            <span class="text-muted">2026-04-15</span>
+                        </div>
+                        <h4 class="serif font-bold text-primary mb-1 group-hover:text-secondary-dark transition-colors">2026 年茶淀玫瑰香新品上市发布会圆满举办</h4>
+                        <p class="text-muted text-sm leading-relaxed line-clamp-2">全新包装、全新礼盒线与 IP 周边首次亮相，数十家媒体现场报道……</p>
+                    </div>
+                </a>
+                <a href="#" data-action="open-article" data-article="news-2" class="flex gap-4 p-5 bg-white rounded-2xl border border-secondary/10 card-hover group">
+                    <div class="w-24 h-24 rounded-lg img-frame flex-shrink-0">
+                        <img src="https://p3-doubao-search-sign.byteimg.com/labis/cab0be2d25feff84aef6703f48ae3c8b~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1792155819&x-signature=4Xw4ZPbwYFrnSCkTF5B08DVzS0c%3D" alt="获奖" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex items-center gap-2 mb-1 text-xs">
+                            <span class="bg-secondary/20 text-secondary-dark px-2 py-0.5 rounded">奖项荣誉</span>
+                            <span class="text-muted">2026-03-28</span>
+                        </div>
+                        <h4 class="serif font-bold text-primary mb-1 group-hover:text-secondary-dark transition-colors">荣获"全国优质地理标志农产品"称号</h4>
+                        <p class="text-muted text-sm leading-relaxed line-clamp-2">经农业农村部层层评选，茶淀玫瑰香凭借品质与品牌建设成果脱颖而出……</p>
+                    </div>
+                </a>
+                <a href="#" data-action="open-article" data-article="news-3" class="flex gap-4 p-5 bg-white rounded-2xl border border-secondary/10 card-hover group">
+                    <div class="w-24 h-24 rounded-lg img-frame flex-shrink-0">
+                        <img src="https://p3-doubao-search-sign.byteimg.com/labis/c442c816574ddd567c74ff3a5a63d4e9~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1792155819&x-signature=CZuVmHKHmv7hRImZ17y8w1qC1B8%3D" alt="助农" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex items-center gap-2 mb-1 text-xs">
+                            <span class="bg-accent/10 text-accent px-2 py-0.5 rounded">三农动态</span>
+                            <span class="text-muted">2026-02-10</span>
+                        </div>
+                        <h4 class="serif font-bold text-primary mb-1 group-hover:text-secondary-dark transition-colors">助农计划升级：签约农户再增 10 户</h4>
+                        <p class="text-muted text-sm leading-relaxed line-clamp-2">平台助农计划持续扩容，带动更多茶淀本地种植户进入品牌化通道……</p>
+                    </div>
+                </a>
+                <a href="#" data-action="open-article" data-article="news-4" class="flex gap-4 p-5 bg-white rounded-2xl border border-secondary/10 card-hover group">
+                    <div class="w-24 h-24 rounded-lg img-frame flex-shrink-0">
+                        <img src="https://p11-doubao-search-sign.byteimg.com/labis/3f36d4bb9fc5265b56cda378276dd029~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1792155819&x-signature=EeHNFKti8Py3cN9ACOrHvH7Z%2Bek%3D" alt="文化" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex items-center gap-2 mb-1 text-xs">
+                            <span class="bg-primary/10 text-primary px-2 py-0.5 rounded">文化融合</span>
+                            <span class="text-muted">2026-01-20</span>
+                        </div>
+                        <h4 class="serif font-bold text-primary mb-1 group-hover:text-secondary-dark transition-colors">与天津古文化街开启"津味联名"活动</h4>
+                        <p class="text-muted text-sm leading-relaxed line-clamp-2">葡萄精灵 IP 走进古文化街，与杨柳青年画、泥人张等非遗技艺跨界……</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+</div>
+
+</main>
+
+
+<!-- ============== FOOTER ============== -->
+<footer class="bg-gradient-to-b from-ink to-black text-white pt-16 pb-8">
+    <div class="container mx-auto px-4 lg:px-8">
+        <div class="grid md:grid-cols-4 gap-10 pb-10 border-b border-white/10">
+            <div>
+                <div class="flex items-center gap-3 mb-5">
+                    <div class="w-11 h-11 rounded-full bg-gradient-to-br from-primary to-primary-dark flex items-center justify-center ring-2 ring-secondary/40 overflow-hidden">
+                        <img src="https://p6-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/super_tool/db99fb7850c34161baba6e4f64bf3527~tplv-a9rns2rl98-image.image?lk3s=8e244e95&rcl=20260419210306E3DDC5DD6356C2AA529E&rrcfp=f06b921b&x-expires=1779195842&x-signature=%2BzrJsoPiYxhPtL%2FbcLtmUrBz2nI%3D" alt="IP" class="w-full h-full object-cover">
+                    </div>
+                    <div>
+                        <div class="serif font-bold">茶淀玫瑰香</div>
+                        <div class="eyebrow !text-secondary text-xs">Since 1890</div>
+                    </div>
+                </div>
+                <p class="text-white/60 text-sm leading-relaxed">天津茶淀镇地理标志保护产品，百年传承，津味甜蜜。</p>
+                <div class="flex gap-3 mt-5">
+                    <a href="#" class="w-9 h-9 rounded-full bg-white/10 hover:bg-secondary hover:text-ink flex items-center justify-center transition-colors"><i class="fa fa-weibo"></i></a>
+                    <a href="#" class="w-9 h-9 rounded-full bg-white/10 hover:bg-secondary hover:text-ink flex items-center justify-center transition-colors"><i class="fa fa-wechat"></i></a>
+                    <a href="#" class="w-9 h-9 rounded-full bg-white/10 hover:bg-secondary hover:text-ink flex items-center justify-center transition-colors"><i class="fa fa-qq"></i></a>
+                </div>
+            </div>
+            <div>
+                <h5 class="serif font-bold mb-4 text-secondary">快速导航</h5>
+                <ul class="space-y-2 text-sm text-white/70">
+                    <li><a href="#" data-tab="ip" class="tab-switcher hover:text-secondary">IP 展示</a></li>
+                    <li><a href="#" data-tab="trade" class="tab-switcher hover:text-secondary">助农交易</a></li>
+                    <li><a href="#" data-tab="promote" class="tab-switcher hover:text-secondary">互动推广</a></li>
+                    <li><a href="#" data-tab="data" class="tab-switcher hover:text-secondary">数据服务</a></li>
+                    <li><a href="#" data-tab="more" class="tab-switcher hover:text-secondary">故事馆</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="serif font-bold mb-4 text-secondary">联系我们</h5>
+                <ul class="space-y-2 text-sm text-white/70">
+                    <li class="flex gap-2"><i class="fa fa-phone mt-1"></i>400-888-6666</li>
+                    <li class="flex gap-2"><i class="fa fa-envelope-o mt-1"></i>contact@chadian.cn</li>
+                    <li class="flex gap-2"><i class="fa fa-map-marker mt-1"></i>天津市滨海新区茶淀镇</li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="serif font-bold mb-4 text-secondary">订阅动态</h5>
+                <p class="text-white/60 text-sm mb-3">获取新品发布与限时优惠</p>
+                <form id="footerSubscribe" class="flex gap-2">
+                    <input type="email" required placeholder="邮箱地址" class="flex-1 px-3 py-2 rounded-full bg-white/10 border border-white/20 text-white placeholder-white/40 focus:border-secondary focus:outline-none text-sm">
+                    <button type="submit" class="btn-gold !py-2 !px-4 !text-sm">订阅</button>
+                </form>
+            </div>
+        </div>
+        <div class="pt-6 text-center text-white/50 text-xs">
+            <p>© 2026 天津茶淀玫瑰香葡萄 · 地理标志保护产品 · 津 ICP 备 2026xxxxxx 号</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Back to top -->
+<button id="backTop" onclick="scrollTop()" class="back-top" aria-label="回到顶部"><i class="fa fa-arrow-up"></i></button>
+
+<!-- ============== MODALS ============== -->
+
+<!-- Modal: Cart -->
+<div id="modal-cart" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 modal-backdrop" onclick="handleBackdropClick(event,'cart')">
+    <div class="bg-white rounded-2xl max-w-lg w-full max-h-[90vh] overflow-y-auto shadow-2xl" onclick="event.stopPropagation()">
+        <div class="flex justify-between items-center p-5 border-b border-secondary/20">
+            <h3 class="serif text-xl font-bold text-primary"><i class="fa fa-shopping-cart mr-2"></i>我的购物车</h3>
+            <button onclick="closeModal('cart')" class="text-muted hover:text-primary text-xl"><i class="fa fa-times"></i></button>
+        </div>
+        <div id="cartItems" class="p-5 space-y-3 min-h-[150px]"></div>
+        <div class="p-5 border-t border-secondary/20 bg-cream">
+            <div class="flex justify-between items-center mb-4">
+                <span class="text-sm text-muted">合计</span>
+                <span id="cartTotal" class="display text-2xl font-semibold text-primary">¥ 0.00</span>
+            </div>
+            <button onclick="checkout()" class="btn-primary w-full">
+                <i class="fa fa-credit-card mr-2"></i>立即结算
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Batch inquiry -->
+<div id="modal-batch" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 modal-backdrop" onclick="handleBackdropClick(event,'batch')">
+    <div class="bg-white rounded-2xl max-w-lg w-full max-h-[90vh] overflow-y-auto shadow-2xl" onclick="event.stopPropagation()">
+        <div class="flex justify-between items-center p-5 border-b border-secondary/20">
+            <h3 class="serif text-xl font-bold text-primary"><i class="fa fa-file-text-o mr-2"></i>批量采购询价</h3>
+            <button onclick="closeModal('batch')" class="text-muted hover:text-primary text-xl"><i class="fa fa-times"></i></button>
+        </div>
+        <form id="batchForm" class="p-5 space-y-4">
+            <div><label class="text-xs text-muted mb-1 block">企业/单位名称 *</label><input required type="text" class="w-full px-3 py-2 border border-secondary/30 rounded-lg focus:border-primary focus:outline-none"></div>
+            <div><label class="text-xs text-muted mb-1 block">联系人 *</label><input required type="text" class="w-full px-3 py-2 border border-secondary/30 rounded-lg focus:border-primary focus:outline-none"></div>
+            <div><label class="text-xs text-muted mb-1 block">手机号 *</label><input required type="tel" pattern="[0-9]{11}" class="w-full px-3 py-2 border border-secondary/30 rounded-lg focus:border-primary focus:outline-none"></div>
+            <div class="grid grid-cols-2 gap-3">
+                <div><label class="text-xs text-muted mb-1 block">意向产品</label>
+                    <select class="w-full px-3 py-2 border border-secondary/30 rounded-lg focus:border-primary focus:outline-none">
+                        <option>新鲜玫瑰香葡萄</option><option>精品礼盒</option><option>IP 联名款</option><option>葡萄干</option>
+                    </select>
+                </div>
+                <div><label class="text-xs text-muted mb-1 block">数量 (kg)</label><input required type="number" min="100" class="w-full px-3 py-2 border border-secondary/30 rounded-lg focus:border-primary focus:outline-none"></div>
+            </div>
+            <div><label class="text-xs text-muted mb-1 block">备注</label><textarea rows="3" class="w-full px-3 py-2 border border-secondary/30 rounded-lg focus:border-primary focus:outline-none"></textarea></div>
+            <button type="submit" class="btn-primary w-full">提交询价</button>
+        </form>
+    </div>
+</div>
+
+<!-- Modal: Article -->
+<div id="modal-article" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 modal-backdrop" onclick="handleBackdropClick(event,'article')">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl" onclick="event.stopPropagation()">
+        <div class="flex justify-between items-center p-5 border-b border-secondary/20 sticky top-0 bg-white">
+            <h3 id="articleTitle" class="serif text-xl font-bold text-primary">文章</h3>
+            <button onclick="closeModal('article')" class="text-muted hover:text-primary text-xl"><i class="fa fa-times"></i></button>
+        </div>
+        <div id="articleContent" class="p-6 prose max-w-none text-muted leading-relaxed"></div>
+    </div>
+</div>
+
+<!-- Modal: Search -->
+<div id="modal-search" class="fixed inset-0 z-[100] hidden items-start justify-center p-4 pt-24 modal-backdrop" onclick="handleBackdropClick(event,'search')">
+    <div class="bg-white rounded-2xl max-w-xl w-full shadow-2xl" onclick="event.stopPropagation()">
+        <div class="p-5 border-b border-secondary/20">
+            <div class="flex items-center gap-3">
+                <i class="fa fa-search text-muted"></i>
+                <input id="searchInput" type="text" placeholder="搜索产品、农户、资讯……" class="flex-1 py-2 focus:outline-none serif text-lg">
+                <button onclick="closeModal('search')" class="text-muted text-sm">取消</button>
+            </div>
+        </div>
+        <div class="p-5">
+            <div class="eyebrow mb-3 text-xs">热门搜索</div>
+            <div class="flex flex-wrap gap-2">
+                <button class="pill !py-1 !px-3 !text-xs" data-search="玫瑰香">玫瑰香</button>
+                <button class="pill !py-1 !px-3 !text-xs" data-search="礼盒">礼盒</button>
+                <button class="pill !py-1 !px-3 !text-xs" data-search="张大爷">张大爷</button>
+                <button class="pill !py-1 !px-3 !text-xs" data-search="葡萄干">葡萄干</button>
+                <button class="pill !py-1 !px-3 !text-xs" data-search="IP周边">IP 周边</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Order confirm -->
+<div id="modal-order" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 modal-backdrop" onclick="handleBackdropClick(event,'order')">
+    <div class="bg-white rounded-2xl max-w-md w-full shadow-2xl text-center p-8" onclick="event.stopPropagation()">
+        <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-green-100 flex items-center justify-center">
+            <i class="fa fa-check text-green-500 text-2xl"></i>
+        </div>
+        <h3 class="serif text-xl font-bold text-primary mb-2">订单提交成功</h3>
+        <p class="text-muted text-sm mb-6">我们会尽快为您处理，请保持电话畅通</p>
+        <button onclick="closeModal('order')" class="btn-primary">好的</button>
+    </div>
+</div>
+
+
+<script>
+// ============== STATE ==============
+const products = [
+    { id: 1, name: '新鲜玫瑰香葡萄', price: 68, badge: '日常款', rating: 4.5, reviews: 128, category: 'fresh', img: 'https://p3-doubao-search-sign.byteimg.com/labis/6e7205d94362ce39737dc6320de49272~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1792155819&x-signature=HJQ0J4NSaUR2RUe7j65GeQ35dDk%3D' },
+    { id: 2, name: '精品玫瑰香葡萄礼盒', price: 128, badge: '礼品款', rating: 5, reviews: 86, category: 'fresh', img: 'https://p26-doubao-search-sign.byteimg.com/labis/8dc2262015680f2296186faea96a618b~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1792155819&x-signature=5gWh7YmQDFdy11CJbSu%2FbRVey3U%3D' },
+    { id: 3, name: 'IP 定制包装葡萄', price: 98, badge: 'IP 联名', rating: 4, reviews: 42, category: 'ip', img: 'https://p26-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/super_tool/29e042063b704f81b9aee400fb3678ba~tplv-a9rns2rl98-image.image?lk3s=8e244e95&rcl=20260419210306E3DDC5DD6356C2AA529E&rrcfp=f06b921b&x-expires=1779195849&x-signature=gI0lvTl1jTV%2BRt5BunguI5sgYOE%3D' },
+    { id: 4, name: '玫瑰香葡萄干', price: 48, badge: '衍生品', rating: 4.5, reviews: 64, category: 'derived', img: 'https://p3-doubao-search-sign.byteimg.com/labis/cab0be2d25feff84aef6703f48ae3c8b~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1792155819&x-signature=4Xw4ZPbwYFrnSCkTF5B08DVzS0c%3D' },
+    { id: 5, name: '臻选尊享礼盒', price: 288, badge: '限量款', rating: 5, reviews: 23, category: 'fresh', img: 'https://p26-doubao-search-sign.byteimg.com/labis/8dc2262015680f2296186faea96a618b~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1792155819&x-signature=5gWh7YmQDFdy11CJbSu%2FbRVey3U%3D' },
+    { id: 6, name: '葡萄精灵帆布包', price: 58, badge: '周边', rating: 4.5, reviews: 37, category: 'ip', img: 'https://p6-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/super_tool/db99fb7850c34161baba6e4f64bf3527~tplv-a9rns2rl98-image.image?lk3s=8e244e95&rcl=20260419210306E3DDC5DD6356C2AA529E&rrcfp=f06b921b&x-expires=1779195842&x-signature=%2BzrJsoPiYxhPtL%2FbcLtmUrBz2nI%3D' },
+    { id: 7, name: '玫瑰香葡萄酒', price: 198, badge: '衍生品', rating: 4.5, reviews: 51, category: 'derived', img: 'https://p3-doubao-search-sign.byteimg.com/labis/cab0be2d25feff84aef6703f48ae3c8b~tplv-be4g95zd3a-image.jpeg?lk3s=feb11e32&x-expires=1792155819&x-signature=4Xw4ZPbwYFrnSCkTF5B08DVzS0c%3D' },
+    { id: 8, name: '葡萄精灵马克杯', price: 38, badge: '周边', rating: 4, reviews: 29, category: 'ip', img: 'https://p6-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/super_tool/db99fb7850c34161baba6e4f64bf3527~tplv-a9rns2rl98-image.image?lk3s=8e244e95&rcl=20260419210306E3DDC5DD6356C2AA529E&rrcfp=f06b921b&x-expires=1779195842&x-signature=%2BzrJsoPiYxhPtL%2FbcLtmUrBz2nI%3D' }
+];
+let cart = [];
+let currentCategory = 'all';
+let chartsInitialized = false;
+
+// ============== TOAST ==============
+let toastTimeout;
+function showToast(msg, type = '') {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.className = 'toast show ' + type;
+    clearTimeout(toastTimeout);
+    toastTimeout = setTimeout(() => t.classList.remove('show'), 2600);
+}
+
+// ============== MODAL ==============
+function openModal(id) {
+    const m = document.getElementById('modal-' + id);
+    if (!m) return;
+    m.classList.remove('hidden');
+    m.classList.add('flex');
+    document.body.style.overflow = 'hidden';
+    if (id === 'cart') renderCart();
+}
+function closeModal(id) {
+    const m = document.getElementById('modal-' + id);
+    if (!m) return;
+    m.classList.add('hidden');
+    m.classList.remove('flex');
+    document.body.style.overflow = '';
+}
+function handleBackdropClick(e, id) {
+    if (e.target.id === 'modal-' + id) closeModal(id);
+}
+// ESC 关闭
+document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+        ['cart','batch','article','search','order'].forEach(closeModal);
+    }
+});
+
+// ============== TAB SWITCHING ==============
+function switchTab(tabId) {
+    // hide all panels
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    // show target
+    const target = document.getElementById('tab-' + tabId);
+    if (target) target.classList.add('active');
+    // nav active state
+    document.querySelectorAll('.tab-switcher').forEach(a => {
+        if (a.dataset.tab === tabId) a.classList.add('active');
+        else a.classList.remove('active');
+    });
+    // 滚动到顶 + 关闭移动菜单
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    document.getElementById('mobileNav').classList.add('hidden');
+    document.getElementById('mobileNav').classList.remove('flex');
+    // 如果切到 data tab 初始化图表
+    if (tabId === 'data' && !chartsInitialized) {
+        setTimeout(initCharts, 100);
+        chartsInitialized = true;
+    }
+    // 触发 reveal
+    setTimeout(triggerReveal, 50);
+}
+
+// 点击 .tab-switcher 或 [data-tab-target] 都能切换
+document.addEventListener('click', e => {
+    const t1 = e.target.closest('.tab-switcher');
+    if (t1 && t1.dataset.tab) {
+        e.preventDefault();
+        switchTab(t1.dataset.tab);
+        return;
+    }
+    const t2 = e.target.closest('[data-tab-target]');
+    if (t2 && t2.dataset.tabTarget) {
+        e.preventDefault();
+        switchTab(t2.dataset.tabTarget);
+        return;
+    }
+});
+
+// ============== MOBILE NAV ==============
+function toggleMobileNav() {
+    const n = document.getElementById('mobileNav');
+    n.classList.toggle('hidden');
+    n.classList.toggle('flex');
+}
+
+// ============== REVEAL ==============
+function triggerReveal() {
+    const els = document.querySelectorAll('.tab-panel.active .reveal');
+    els.forEach((el, i) => {
+        if (el.classList.contains('show')) return;
+        setTimeout(() => el.classList.add('show'), i * 80);
+    });
+}
+const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('show'); });
+}, { threshold: 0.15 });
+// Initial reveal
+window.addEventListener('load', () => {
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    triggerReveal();
+});
+
+// ============== BACK TO TOP ==============
+const backTop = document.getElementById('backTop');
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 400) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+});
+function scrollTop() { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+
+// ============== PRODUCTS ==============
+function starHTML(rating) {
+    let s = '';
+    const full = Math.floor(rating);
+    const half = rating % 1 >= 0.5;
+    for (let i = 0; i < full; i++) s += '<i class="fa fa-star"></i>';
+    if (half) s += '<i class="fa fa-star-half-o"></i>';
+    for (let i = 0; i < 5 - full - (half ? 1 : 0); i++) s += '<i class="fa fa-star-o"></i>';
+    return s;
+}
+function badgeColor(b) {
+    const m = { '日常款': 'bg-secondary text-ink', '礼品款': 'bg-accent text-white', 'IP 联名': 'bg-primary text-white', '衍生品': 'bg-ink text-white', '限量款': 'bg-accent text-white', '周边': 'bg-primary text-white' };
+    return m[b] || 'bg-primary text-white';
+}
+function renderProducts() {
+    const grid = document.getElementById('productGrid');
+    if (!grid) return;
+    const list = currentCategory === 'all' ? products : products.filter(p => p.category === currentCategory);
+    grid.innerHTML = list.map(p => `
+        <div class="bg-white rounded-2xl shadow-sm border border-secondary/10 overflow-hidden card-hover group">
+            <div class="relative img-frame h-44">
+                <img src="${p.img}" alt="${p.name}" class="w-full h-full object-cover">
+                <span class="absolute top-2 right-2 ${badgeColor(p.badge)} px-2 py-0.5 rounded-full text-xs font-bold">${p.badge}</span>
+            </div>
+            <div class="p-4">
+                <h4 class="serif font-bold text-primary mb-1 text-sm truncate">${p.name}</h4>
+                <div class="flex items-center mb-2">
+                    <div class="stars text-xs">${starHTML(p.rating)}</div>
+                    <span class="text-muted text-xs ml-2">(${p.reviews})</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="display text-xl font-semibold text-primary">¥${p.price}</span>
+                    <button onclick="addToCart(${p.id})" class="w-8 h-8 rounded-full bg-gradient-to-br from-primary to-primary-dark text-white hover:from-secondary hover:to-secondary-dark transition-colors flex items-center justify-center">
+                        <i class="fa fa-plus text-xs"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    `).join('');
+}
+document.addEventListener('click', e => {
+    const p = e.target.closest('[data-category]');
+    if (p) {
+        currentCategory = p.dataset.category;
+        document.querySelectorAll('[data-category]').forEach(b => b.classList.remove('active'));
+        p.classList.add('active');
+        renderProducts();
+    }
+});
+
+// ============== CART ==============
+function addToCart(id) {
+    const p = products.find(x => x.id === id);
+    if (!p) return;
+    const item = cart.find(x => x.id === id);
+    if (item) item.qty++;
+    else cart.push({ ...p, qty: 1 });
+    updateCartBadge();
+    showToast(`已加入 ${p.name}`, 'success');
+}
+function updateCartBadge() {
+    const b = document.getElementById('cartBadge');
+    const n = cart.reduce((s, x) => s + x.qty, 0);
+    if (n > 0) { b.textContent = n; b.classList.remove('hidden'); }
+    else b.classList.add('hidden');
+}
+function renderCart() {
+    const box = document.getElementById('cartItems');
+    const total = document.getElementById('cartTotal');
+    if (!cart.length) {
+        box.innerHTML = '<div class="text-center text-muted py-8"><i class="fa fa-shopping-cart text-4xl mb-3 opacity-30"></i><p>购物车还是空的</p></div>';
+        total.textContent = '¥ 0.00';
+        return;
+    }
+    box.innerHTML = cart.map(i => `
+        <div class="flex items-center gap-3 pb-3 border-b border-secondary/10 last:border-0">
+            <img src="${i.img}" class="w-14 h-14 rounded-lg object-cover">
+            <div class="flex-1">
+                <div class="serif font-bold text-sm text-primary">${i.name}</div>
+                <div class="text-primary text-sm">¥${i.price}</div>
+            </div>
+            <div class="flex items-center gap-2">
+                <button onclick="changeQty(${i.id},-1)" class="w-7 h-7 rounded-full border border-secondary/40 text-primary"><i class="fa fa-minus text-xs"></i></button>
+                <span class="w-6 text-center font-bold">${i.qty}</span>
+                <button onclick="changeQty(${i.id},1)" class="w-7 h-7 rounded-full border border-secondary/40 text-primary"><i class="fa fa-plus text-xs"></i></button>
+                <button onclick="removeItem(${i.id})" class="text-accent ml-1"><i class="fa fa-trash-o"></i></button>
+            </div>
+        </div>
+    `).join('');
+    const t = cart.reduce((s, i) => s + i.qty * i.price, 0);
+    total.textContent = '¥ ' + t.toFixed(2);
+}
+function changeQty(id, d) {
+    const i = cart.find(x => x.id === id);
+    if (!i) return;
+    i.qty += d;
+    if (i.qty < 1) cart = cart.filter(x => x.id !== id);
+    updateCartBadge();
+    renderCart();
+}
+function removeItem(id) {
+    cart = cart.filter(x => x.id !== id);
+    updateCartBadge();
+    renderCart();
+}
+function checkout() {
+    if (!cart.length) { showToast('购物车是空的', 'gold'); return; }
+    cart = [];
+    updateCartBadge();
+    closeModal('cart');
+    openModal('order');
+}
+
+// ============== ARTICLES ==============
+const articles = {
+    'origin': { title: '茶淀镇的由来', body: '茶淀镇位于天津市滨海新区，因历史上是茶马古道的重要驿站而得名。这片土地东依渤海，西接海河，昼夜温差大、土壤富含矿物质，形成了独特的种植环境。百年前，一批来自山东、河北的移民将葡萄苗带到这里，经过几代人的选育，最终培育出茶淀玫瑰香这一特色品种。' },
+    'history': { title: '玫瑰香葡萄的历史', body: '玫瑰香葡萄在茶淀镇已有百年种植历史。从最初的少数几家农户到如今的规模化种植，见证了这片土地的变迁与发展。上世纪八十年代，茶淀玫瑰香首次进入国家优质果品名录；进入新世纪，获得国家地理标志保护产品认证；如今，借助数字化平台，它正走向更广阔的市场。' },
+    'culture': { title: '津味文化融合', body: '茶淀玫瑰香葡萄与天津丰富的民俗文化相融合，成为天津特色农产品的代表之一。从杨柳青年画中的瑞果，到泥人张手中的葡萄造型，从天津小吃的甜品搭配，到古文化街的 IP 联名，玫瑰香葡萄承载着浓郁的津味风情，也为品牌注入了源源不断的文化活力。' },
+    'story-zhang': { title: '张大爷的葡萄梦', body: '"我种了一辈子葡萄。"张大爷说这话时正坐在自家葡萄架下，手里摩挲着一串刚摘的玫瑰香。二十亩地，是他从父亲手里接过来的，那时他才十几岁。如今孙子都上大学了，园子还在。他说，玫瑰香不只是一种味道，是一代人的念想。' },
+    'story-li': { title: '李家庄合作社的蜕变', body: '李家庄合作社成立于 2015 年，由 12 户葡萄种植户发起。从单打独斗到抱团发展，从散户议价到集中采购，再到如今统一品牌、统一标准、统一销售，合作社走过了整整十年。50 亩田地背后是几十户农人的生计，也是茶淀产业升级的一个缩影。' },
+    'news-1': { title: '2026 年新品上市发布会圆满举办', body: '2026 年 4 月 15 日，茶淀玫瑰香新品上市发布会在天津成功举办。全新的包装设计、全新的礼盒产品线以及葡萄精灵 IP 周边首次亮相，数十家媒体现场报道，线上直播观看人数突破 50 万。' },
+    'news-2': { title: '荣获全国优质地理标志农产品称号', body: '经农业农村部层层评选，茶淀玫瑰香凭借过硬的品质与持续的品牌建设成果，从全国数百个申报品牌中脱颖而出，荣获"全国优质地理标志农产品"称号。' },
+    'news-3': { title: '助农计划升级：签约农户再增 10 户', body: '平台助农计划持续扩容，2026 年第一季度新签约 10 户茶淀本地种植户。新加入的农户将获得品牌授权、包装定制、冷链直采、数字化营销等全链路赋能，预计全年人均增收超过 2 万元。' },
+    'news-4': { title: '与天津古文化街开启"津味联名"活动', body: '葡萄精灵 IP 走进古文化街，与杨柳青年画、泥人张等非遗技艺跨界融合。活动期间推出限量联名礼盒、文创衍生品，以及沉浸式津味体验展，让年轻消费者以新的方式认识这片土地。' }
+};
+
+// ============== UNIVERSAL ACTION DISPATCHER ==============
+document.addEventListener('click', e => {
+    const btn = e.target.closest('[data-action]');
+    if (!btn) return;
+    const action = btn.dataset.action;
+    if (action === 'open-article') {
+        const key = btn.dataset.article;
+        const a = articles[key];
+        if (a) {
+            document.getElementById('articleTitle').textContent = a.title;
+            document.getElementById('articleContent').innerHTML = `<p class="mb-4 leading-loose">${a.body}</p><div class="mt-6 pt-4 border-t border-secondary/20 text-xs text-muted">— 茶淀玫瑰香品牌编辑部 —</div>`;
+            openModal('article');
+        }
+    } else if (action === 'view-farm') {
+        showToast(`进入「${btn.dataset.farm}」详情页`, 'success');
+    } else if (action === 'view-more-farmers') {
+        showToast('正在加载更多农户…', 'gold');
+    } else if (action === 'view-more-products') {
+        showToast('正在加载更多产品…', 'gold');
+    } else if (action === 'join-topic') {
+        showToast(`已参与话题 #${btn.dataset.topic}`, 'success');
+    } else if (action === 'enter-live') {
+        showToast(`正在进入直播间：${btn.dataset.live}`, 'success');
+    } else if (action === 'remind-live') {
+        showToast(`已预约提醒：${btn.dataset.live}`, 'success');
+    } else if (action === 'share') {
+        showToast(`已打开${{ wechat: '微信', weibo: '微博', qq: 'QQ', link: '链接复制' }[btn.dataset.channel]}分享`, 'success');
+    } else if (action === 'copy-invite') {
+        const code = document.getElementById('inviteCode').textContent;
+        navigator.clipboard?.writeText(code).catch(() => {});
+        showToast(`邀请码 ${code} 已复制`, 'gold');
+    }
+});
+
+// ============== FORMS ==============
+document.getElementById('pickForm')?.addEventListener('submit', e => {
+    e.preventDefault();
+    e.target.reset();
+    showToast('采摘预约已提交，我们会尽快联系您', 'success');
+});
+document.getElementById('batchForm')?.addEventListener('submit', e => {
+    e.preventDefault();
+    e.target.reset();
+    closeModal('batch');
+    showToast('询价已提交，专员将在 1 个工作日内联系您', 'success');
+});
+document.getElementById('heroSubscribe')?.addEventListener('submit', e => {
+    e.preventDefault();
+    e.target.reset();
+    showToast('订阅成功，感谢您的关注', 'success');
+});
+document.getElementById('footerSubscribe')?.addEventListener('submit', e => {
+    e.preventDefault();
+    e.target.reset();
+    showToast('订阅成功', 'success');
+});
+
+// Search hot tags
+document.querySelectorAll('[data-search]').forEach(b => {
+    b.addEventListener('click', () => {
+        document.getElementById('searchInput').value = b.dataset.search;
+        showToast(`搜索「${b.dataset.search}」…`, 'gold');
+        setTimeout(() => closeModal('search'), 600);
+    });
+});
+
+// ============== CHARTS ==============
+function initCharts() {
+    const grape = '#5B1D85';
+    const gold = '#D4AF37';
+    const bg = ctx => {
+        const g = ctx.createLinearGradient(0, 0, 0, 260);
+        g.addColorStop(0, 'rgba(91,29,133,0.35)');
+        g.addColorStop(1, 'rgba(91,29,133,0.02)');
+        return g;
+    };
+    // Sales line
+    const c1 = document.getElementById('chartSales');
+    if (c1) new Chart(c1, {
+        type: 'line',
+        data: {
+            labels: ['5月','6月','7月','8月','9月','10月','11月','12月','1月','2月','3月','4月'],
+            datasets: [{
+                label: '销售额 (万)',
+                data: [82, 95, 112, 186, 215, 198, 148, 135, 105, 88, 115, 142],
+                borderColor: grape,
+                backgroundColor: ctx => bg(ctx.chart.ctx),
+                fill: true, tension: .4, borderWidth: 2.5,
+                pointBackgroundColor: gold, pointBorderColor: grape, pointBorderWidth: 2, pointRadius: 4
+            }]
+        },
+        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { y: { grid: { color: 'rgba(91,29,133,0.08)' } }, x: { grid: { display: false } } } }
+    });
+    // Doughnut
+    const c2 = document.getElementById('chartMix');
+    if (c2) new Chart(c2, {
+        type: 'doughnut',
+        data: { labels: ['新鲜葡萄','礼盒','衍生品','IP 周边'], datasets: [{ data: [48,28,16,8], backgroundColor: ['#5B1D85','#D4AF37','#8B4DB3','#C1272D'], borderWidth: 0 }] },
+        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10, padding: 14 } } }, cutout: '65%' }
+    });
+    // Bar
+    const c3 = document.getElementById('chartAge');
+    if (c3) new Chart(c3, {
+        type: 'bar',
+        data: { labels: ['18-24','25-34','35-44','45-54','55+'], datasets: [{ data: [12, 38, 28, 15, 7], backgroundColor: [grape, gold, grape, gold, grape], borderRadius: 6 }] },
+        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { y: { grid: { color: 'rgba(91,29,133,0.08)' } }, x: { grid: { display: false } } } }
+    });
+    // Horizontal bar
+    const c4 = document.getElementById('chartRegion');
+    if (c4) new Chart(c4, {
+        type: 'bar',
+        data: { labels: ['北京','上海','天津','深圳','广州'], datasets: [{ data: [1280, 960, 1820, 780, 650], backgroundColor: ctx => {
+            const g = ctx.chart.ctx.createLinearGradient(0, 0, 400, 0); g.addColorStop(0, grape); g.addColorStop(1, gold); return g;
+        }, borderRadius: 6 }] },
+        options: { indexAxis: 'y', responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { x: { grid: { color: 'rgba(91,29,133,0.08)' } }, y: { grid: { display: false } } } }
+    });
+    // Radar
+    const c5 = document.getElementById('chartRadar');
+    if (c5) new Chart(c5, {
+        type: 'radar',
+        data: { labels: ['品质','口碑','包装','配送','价格','服务'], datasets: [
+            { label: '2025', data: [72,68,65,75,70,62], backgroundColor: 'rgba(212,175,55,0.2)', borderColor: gold, borderWidth: 2, pointBackgroundColor: gold },
+            { label: '2026', data: [88,85,92,88,82,86], backgroundColor: 'rgba(91,29,133,0.25)', borderColor: grape, borderWidth: 2, pointBackgroundColor: grape }
+        ] },
+        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'bottom' } }, scales: { r: { beginAtZero: true, max: 100, grid: { color: 'rgba(91,29,133,0.12)' }, angleLines: { color: 'rgba(91,29,133,0.15)' }, pointLabels: { font: { size: 12 } }, ticks: { display: false } } } }
+    });
+}
+
+// ============== INIT ==============
+renderProducts();
+</script>
+
+</body>
+</html>
